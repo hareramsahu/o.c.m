@@ -1,0 +1,2507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="riso">
+  <title>Class 12 Maharashtra HSC Commerce — Complete Math 1 &amp; Math 2 Masterclass</title>
+
+  <!-- Riso Style Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- KaTeX Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/contrib/auto-render.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Riso Style Tokens */
+      --background: #f7f3ea;
+      --surface-container-low: #ffffff;
+      --surface-container: #efe8d8;
+      --surface-container-high: #fff8b3;
+
+      --on-surface: #1d2a5a;
+      --on-surface-variant: #3d4775;
+
+      --outline: #1d2a5a;
+      --outline-variant: #c3c6d9;
+
+      --primary: #006aa8;
+      --on-primary: #ffffff;
+      --primary-container: #ffe800;
+      --on-primary-container: #1d2a5a;
+      --secondary: #ff52b4;
+      --tertiary: #d00074;
+      --error: #c0262d;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #0078bf;
+      --data-2: #d00074;
+      --data-3: #1d2a5a;
+      --data-4: #d9531e;
+      --data-context: #b4b8cc;
+
+      /* Fonts */
+      --font-headline: 'Archivo', sans-serif;
+      --font-body: 'Work Sans', sans-serif;
+      --font-label: 'Space Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.5rem;
+      --rounded-full: 9999px;
+
+      /* Riso effects */
+      --misregister: 3px 2px 0 rgb(255 82 180 / 0.85);
+      --ink-border: 2px solid var(--outline);
+      --ink-border-thin: 1.5px solid var(--outline-variant);
+      --offset-pink: 5px 5px 0 var(--secondary);
+      --offset-blue: 5px 5px 0 var(--primary);
+      --offset-sm: 3px 3px 0 var(--primary);
+      --offset-sm-pink: 3px 3px 0 var(--secondary);
+      --halftone: radial-gradient(rgb(29 42 90 / 0.07) 1px, transparent 1.2px);
+      --halftone-size: 6px 6px;
+
+      /* 2. Shared Tokens */
+      --positive: #0d7a4a;
+      --positive-bg: #dff5ea;
+      --warning: #b45309;
+      --error-bg: #fde8e8;
+      --focus: var(--primary);
+
+      /* Narrative Type Scale */
+      --display-size: clamp(2.35rem, 1.4rem + 3.6vw, 4.4rem);
+      --headline-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem);
+      --subhead-size: clamp(1.2rem, 1.05rem + 0.55vw, 1.45rem);
+      --body-size: clamp(1.0625rem, 1rem + 0.2vw, 1.15rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing Scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base Reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      background-image: var(--halftone);
+      background-size: var(--halftone-size);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+    }
+
+    .misregister {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      color: var(--primary);
+      text-shadow: var(--misregister);
+    }
+
+    .hero-title {
+      font-size: var(--display-size);
+      margin-block: var(--space-sm) var(--space-md);
+    }
+
+    .section-title {
+      font-size: var(--headline-size);
+      margin-bottom: var(--space-sm);
+    }
+
+    .subhead {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      color: var(--on-surface);
+    }
+
+    p {
+      margin: 0 0 var(--space-md) 0;
+      max-width: 68ch;
+    }
+
+    .highlight-flood {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: 0 var(--space-xs);
+      font-weight: 600;
+      border-radius: var(--rounded);
+    }
+
+    .kicker-magenta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--tertiary);
+    }
+
+    /* Stamp Labels */
+    .stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: var(--primary);
+      color: var(--on-primary);
+      border-radius: var(--rounded-full);
+      padding: var(--space-xs) var(--space-sm);
+      white-space: nowrap;
+    }
+
+    .stamp-yellow {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: var(--ink-border);
+    }
+
+    .stamp-navy {
+      background: var(--on-surface);
+      color: var(--surface-container-low);
+    }
+
+    /* Riso Ink Blocks */
+    .ink-block {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-lg);
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .ink-block-blue {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+    }
+
+    .ink-block-yellow {
+      background: var(--surface-container-high);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+    }
+
+    .ink-panel-recessed {
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-radius: var(--rounded);
+      border: var(--ink-border);
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: var(--on-surface);
+      box-shadow: var(--offset-sm);
+    }
+    .btn-primary:hover {
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 var(--primary);
+    }
+    .btn-primary:active {
+      transform: translate(3px, 3px);
+      box-shadow: none;
+    }
+
+    .btn-secondary {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: var(--offset-sm-pink);
+    }
+    .btn-secondary:hover {
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 var(--secondary);
+    }
+    .btn-secondary:active {
+      transform: translate(3px, 3px);
+      box-shadow: none;
+    }
+
+    .btn-outline {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      box-shadow: var(--offset-sm);
+    }
+    .btn-outline:hover {
+      background: var(--surface-container-high);
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 var(--primary);
+    }
+    .btn-outline.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--offset-sm-pink);
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    /* Key Figures Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .kpi-tile {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+    .kpi-tile:nth-child(even) {
+      background: var(--surface-container-high);
+      box-shadow: var(--offset-blue);
+    }
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+    .kpi-value {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: clamp(2rem, 1.5rem + 1.5vw, 2.8rem);
+      line-height: 1;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Jump Strip */
+    .jump-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      align-items: center;
+      justify-content: space-between;
+    }
+    .jump-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .jump-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+      text-decoration: none;
+      border-bottom: 2px solid var(--secondary);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .jump-link:hover {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    /* Progress Bar */
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .progress-track {
+      width: 140px;
+      height: 14px;
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Section Dividers */
+    .section-divider {
+      border: 0;
+      border-top: var(--ink-border);
+      margin-block: var(--space-lg);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+
+    /* Two-Column Asymmetric Split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .split-grid-wide {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Chapter Cards Grid */
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .chapter-card {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .chapter-card:nth-child(even) {
+      background: var(--surface-container-high);
+      box-shadow: var(--offset-blue);
+    }
+
+    .chapter-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+
+    .subpoints-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      font-size: 0.96rem;
+    }
+
+    /* Hinglish Teacher Tip & Board Answer Boxes */
+    .teacher-tip {
+      background: var(--surface-container);
+      border-left: 5px solid var(--primary);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      font-size: 0.95rem;
+    }
+    .teacher-tip strong {
+      color: var(--primary);
+    }
+
+    .board-box {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      box-shadow: var(--offset-sm);
+    }
+    .board-box-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      border-bottom: 2px solid var(--outline);
+      padding-bottom: var(--space-xs);
+      margin-bottom: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* Tables */
+    .riso-table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+    }
+    table.riso-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      font-variant-numeric: tabular-nums;
+    }
+    table.riso-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 2px solid var(--outline);
+      background: var(--surface-container);
+    }
+    table.riso-table td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    table.riso-table tr.row-highlight {
+      background: var(--surface-container-high);
+      font-weight: 600;
+    }
+
+    /* Inputs & Sliders */
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-surface);
+    }
+    .riso-input, .riso-select {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-family: var(--font-label);
+      font-size: 0.95rem;
+      color: var(--on-surface);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      width: 100%;
+    }
+    .riso-input:focus, .riso-select:focus {
+      box-shadow: var(--offset-sm);
+    }
+    .riso-range {
+      width: 100%;
+      accent-color: var(--primary);
+      min-height: 32px;
+      cursor: pointer;
+    }
+
+    .controls-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+
+    /* SVG Charts & Labs */
+    .viz-frame {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-lg);
+    }
+    .viz-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      margin-bottom: var(--space-xs);
+    }
+    .chart-box {
+      width: 100%;
+      min-height: 280px;
+    }
+
+    /* Overprint Chart Marks */
+    .overprint-mark {
+      mix-blend-mode: multiply;
+      transition: transform var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out);
+    }
+
+    /* Matrix Grid */
+    .matrix-table {
+      border-collapse: collapse;
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      margin-block: var(--space-sm);
+    }
+    .matrix-table td, .matrix-table th {
+      border: 1.5px solid var(--outline);
+      padding: var(--space-xs) var(--space-sm);
+      text-align: center;
+      min-width: 48px;
+      transition: background-color var(--dur-short) var(--ease-out);
+    }
+    .matrix-table td.cell-zero {
+      background: var(--primary-container);
+      font-weight: 700;
+    }
+    .matrix-table td.cell-assigned {
+      background: var(--secondary);
+      color: var(--on-surface);
+      font-weight: 700;
+      outline: 2px solid var(--outline);
+    }
+
+    /* Details / Expandable Worked Steps */
+    details.step-drawer {
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      margin-top: var(--space-sm);
+    }
+    details.step-drawer summary {
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Recall Test */
+    .quiz-card {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .quiz-opt-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      text-align: left;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-opt-btn:hover {
+      background: var(--surface-container-high);
+      transform: translate(-1px, -1px);
+    }
+    .quiz-opt-btn.is-correct {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+      box-shadow: 3px 3px 0 var(--positive);
+    }
+    .quiz-opt-btn.is-wrong {
+      background: var(--error-bg);
+      border-color: var(--error);
+      box-shadow: 3px 3px 0 var(--error);
+    }
+    .quiz-feedback {
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--ink-border);
+      font-size: 0.95rem;
+      display: none;
+    }
+    .quiz-feedback.show {
+      display: block;
+    }
+    .quiz-feedback.fb-ok {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+    }
+    .quiz-feedback.fb-err {
+      background: var(--surface-container-high);
+      border-color: var(--error);
+    }
+
+    /* Checklist Pills */
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item.is-done {
+      background: var(--surface-container-high);
+      box-shadow: var(--offset-sm);
+    }
+    .check-item input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Responsive Breakpoint */
+    @media (max-width: 760px) {
+      .split-grid, .split-grid-wide {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-sm);
+        gap: var(--space-lg);
+      }
+      .ink-block, .ink-block-blue, .ink-block-yellow, .viz-frame, .chapter-card, .quiz-card {
+        padding: var(--space-md);
+      }
+      .progress-track {
+        width: 100px;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- HERO / MASTHEAD -->
+    <header class="ink-block reveal">
+      <div class="btn-row" style="justify-content: space-between; margin-bottom: var(--space-sm);">
+        <span class="stamp">MSBSHSE · Subject Code 88 · Std. XII Commerce</span>
+        <span class="stamp stamp-yellow">Complete Math 1 &amp; Math 2 · Hinglish Guide</span>
+      </div>
+
+      <h1 class="misregister hero-title">Class 12 HSC Commerce Maths Masterclass</h1>
+
+      <p style="font-size: 1.15rem; font-weight: 500;">
+        Namaste future topper! Aaj main tumhara personal Maths teacher ban ke <strong>Part I (Mathematics)</strong> aur <strong>Part II (Statistics &amp; Commercial Maths)</strong> ke <span class="highlight-flood">poore 16 chapters</span> zero se board-exam topper level tak cover karunga — bilkul aasaan Hinglish mein, real-life examples, memory tricks, interactive animated labs aur actual Maharashtra HSC board PYQs (2022–2026) ke saath.
+      </p>
+
+      <div class="card-grid" style="margin-top: var(--space-md);">
+        <div class="ink-block kpi-tile">
+          <span class="kpi-label">Board Theory Paper</span>
+          <span class="kpi-value">80 Marks</span>
+          <span class="kicker-magenta">3 Hours · 116 Marks with Option</span>
+        </div>
+        <div class="ink-block kpi-tile">
+          <span class="kpi-label">Total Syllabus</span>
+          <span class="kpi-value">16 Chaps</span>
+          <span class="kicker-magenta">58M Part I + 58M Part II</span>
+        </div>
+        <div class="ink-block kpi-tile">
+          <span class="kpi-label">Application &amp; Skill</span>
+          <span class="kpi-value">61%</span>
+          <span class="kicker-magenta">Ratta nahi, method &amp; logic rule!</span>
+        </div>
+        <div class="ink-block kpi-tile">
+          <span class="kpi-label">Top Weightage Chap</span>
+          <span class="kpi-value">11 Marks</span>
+          <span class="kicker-magenta">Probability Distributions (#1)</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAVIGATION & PROGRESS STRIP -->
+    <nav class="jump-strip reveal" aria-label="Chapter Navigation and Progress">
+      <div class="jump-links">
+        <a class="jump-link" href="#board-dna">1. Board DNA</a>
+        <a class="jump-link" href="#part1-logic-matrices">2. Logic &amp; Matrices</a>
+        <a class="jump-link" href="#part1-calculus">3. Calculus (42M)</a>
+        <a class="jump-link" href="#part2-finance">4. Finance Math</a>
+        <a class="jump-link" href="#part2-stats">5. Regression, Time, Index</a>
+        <a class="jump-link" href="#part2-or-prob">6. LPP, Assignment, Prob</a>
+        <a class="jump-link" href="#recall-test">7. Recall Test</a>
+      </div>
+      <div class="progress-wrap">
+        <span id="mastery-text">0 / 16 Chapters</span>
+        <div class="progress-track" aria-hidden="true">
+          <div id="mastery-bar" class="progress-fill"></div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECTION 1: BOARD PAPER DNA & WEIGHTAGE CHART -->
+    <section id="board-dna" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Step 1 · Board Paper Analysis (2022–2026 PYQ Blueprint)</span>
+        <h2 class="misregister section-title">Board Paper ka DNA &amp; Weightage Map</h2>
+      </div>
+
+      <div class="split-grid">
+        <div class="ink-block-blue">
+          <h3 class="subhead" style="margin-bottom: var(--space-sm);">Paper Pattern samjho — bina confusion!</h3>
+          <p>
+            Maharashtra HSC Commerce paper (Subject Code 88) do equal parts mein divided hota hai: <strong>Section I (Part I) = 40 marks</strong> aur <strong>Section II (Part II) = 40 marks</strong> (options mila ke 58 + 58 = 116 marks). Same blueprint 2024 se 2026 tak har board paper mein repeat hua hai!
+          </p>
+          <div class="riso-table-wrap" style="margin-bottom: var(--space-md);">
+            <table class="riso-table">
+              <thead>
+                <tr>
+                  <th>Question Type</th>
+                  <th>Sec I / Sec II</th>
+                  <th>Marks (with option)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>MCQs (6 per section × 1M)</td>
+                  <td>Q.1(A) &amp; Q.4(A)</td>
+                  <td>12 Marks</td>
+                </tr>
+                <tr>
+                  <td>True/False + Fill Blanks (3+3 × 1M)</td>
+                  <td>Q.1(B,C) &amp; Q.4(B,C)</td>
+                  <td>12 Marks</td>
+                </tr>
+                <tr>
+                  <td>Short Answers (3 Marks each)</td>
+                  <td>Q.2(A), Q.3(A) &amp; Q.5(A), Q.6(A)</td>
+                  <td>36 Marks</td>
+                </tr>
+                <tr>
+                  <td>Long Answers (4 Marks each)</td>
+                  <td>Q.2(B), Q.3(B) &amp; Q.5(B), Q.6(B)</td>
+                  <td>40 Marks</td>
+                </tr>
+                <tr class="row-highlight">
+                  <td>Activity Based (Fill the boxes, 4M)</td>
+                  <td>Q.3(C) &amp; Q.6(C)</td>
+                  <td>16 Marks</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="teacher-tip">
+            <strong>Board Presentation Golden Rule (Sample Answer Book se):</strong><br>
+            Har subjective sum mein ye 4-step chain likhna compulsory hai: <strong>1. Formula / Method → 2. Substitution → 3. Working → 4. Final Answer with Unit (₹, sq. units)</strong>. Aur MCQ mein sirf option letter <em>(a)</em> mat likho — poora answer likho, jaise <code>(a) 2</code>!
+          </div>
+        </div>
+
+        <div class="viz-frame">
+          <div class="viz-title">16 Chapters Weightage (Marks with Option)</div>
+          <p style="font-size: 0.92rem; color: var(--on-surface-variant); margin-bottom: var(--space-sm);">
+            Filter dabao aur dekho kaunse 4 chapters akela <strong>39 marks</strong> dete hain!
+          </p>
+          <div class="btn-row" style="margin-bottom: var(--space-md);">
+            <button type="button" class="btn btn-outline is-active" onclick="filterWeightage('all', this)">All 16 (116M)</button>
+            <button type="button" class="btn btn-outline" onclick="filterWeightage('p1', this)">Part I (58M)</button>
+            <button type="button" class="btn btn-outline" onclick="filterWeightage('p2', this)">Part II (58M)</button>
+            <button type="button" class="btn btn-outline" onclick="filterWeightage('top', this)">High-Yield (8M+)</button>
+          </div>
+          <div id="weightage-chart" class="chart-box" style="min-height: 360px;"></div>
+          <p class="kicker-magenta" style="margin-top: var(--space-sm); margin-bottom: 0;">
+            Part II Memory Line: Money — Regression — Time — Index — LPP — Assignment — Probability
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 2: PART I — LOGIC & MATRICES -->
+    <section id="part1-logic-matrices" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Part I · Chapters 1 &amp; 2 · 16 Marks Total</span>
+        <h2 class="misregister section-title">Mathematical Logic &amp; Matrices</h2>
+      </div>
+
+      <div class="chapter-grid" style="margin-bottom: var(--space-lg);">
+        <!-- Chapter 1 -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 1. Mathematical Logic</h3>
+            <span class="stamp">8 Marks</span>
+          </div>
+          <p>
+            Logic ka simple matlab: aisa sentence jiska answer strictly <strong>True (T)</strong> ya <strong>False (F)</strong> ho sakta hai — usko <strong>Statement</strong> bolte hain. Questions, commands, exclamations aur open sentences (jaise $x + 5 = 9$) statements <em>nahi</em> hote!
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>5 Logical Connectives:</strong> Conjunction ($\land$ = AND), Disjunction ($\lor$ = OR), Negation ($\sim$ = NOT), Conditional ($\to$ = If...then), Biconditional ($\leftrightarrow$ = iff).</li>
+            <li><strong>Quantifiers:</strong> Universal ($\forall$ = "for all") &amp; Existential ($\exists$ = "there exists").</li>
+            <li><strong>Laws &amp; Dual:</strong> Idempotent, Associative, Commutative, Distributive, Identity, Complement, Involution, <strong>De Morgan's Laws</strong>: $\sim(p \land q) \equiv \sim p \lor \sim q$ aur $\sim(p \lor q) \equiv \sim p \land \sim q$. Dual nikalne ke liye $\land \leftrightarrow \lor$ aur $t \leftrightarrow c$ swap karo!</li>
+            <li><strong>Converse, Inverse, Contrapositive of $p \to q$:</strong> Converse = $q \to p$, Inverse = $\sim p \to \sim q$, Contrapositive = $\sim q \to \sim p$.</li>
+            <li><strong>Venn Diagrams &amp; Tautology/Contradiction/Contingency:</strong> Sab T toh Tautology, sab F toh Contradiction, mix toh Contingency.</li>
+          </ul>
+          <div class="teacher-tip">
+            <strong>Memory Trick (No-Fail Table):</strong><br>
+            AND ($\land$): Sirf <em>T &amp; T = T</em>. OR ($\lor$): Sirf <em>F or F = F</em>. Conditional ($p \to q$): Sirf <strong>T $\to$ F = F</strong> ("Agar promise kiya aur tod diya toh False!"). Biconditional ($p \leftrightarrow q$): Same truth values = T!
+          </div>
+        </article>
+
+        <!-- Chapter 2 -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 2. Matrices</h3>
+            <span class="stamp">8 Marks</span>
+          </div>
+          <p>
+            Matrix ek rectangular arrangement hai numbers ka (rows $\times$ columns). Board exam mein ek 1M/2M determinant ya singular matrix sum aur ek <strong>4-mark linear equations</strong> sum pakka aata hai!
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Types &amp; Algebra:</strong> Row, Column, Zero, Square, Diagonal, Scalar, Identity ($I$). Transpose $A^T$ mein rows aur columns swap hote hain. Symmetric: $A^T = A$; Skew-symmetric: $A^T = -A$.</li>
+            <li><strong>Determinant ($|A|$):</strong> Agar $|A| = 0$, toh matrix <strong>Singular</strong> hai (Inverse exist nahi karta!). Agar $|A| \ne 0$, toh Non-singular.</li>
+            <li><strong>Inverse ($A^{-1}$) ke 2 tarike:</strong> (i) <strong>Adjoint Method:</strong> $A^{-1} = \frac{1}{|A|} \text{adj}(A)$, jahan $\text{adj}(A) = [\text{Cofactor}(A)]^T$. (ii) <strong>Elementary Transformations:</strong> Row ya Column operations se $[A \mid I] \to [I \mid A^{-1}]$.</li>
+            <li><strong>System of Equations $AX = B$:</strong> (i) <strong>Inversion Method:</strong> $X = A^{-1}B$. (ii) <strong>Reduction Method:</strong> $A$ ko upper/lower triangular banao (zero laake) aur back-substitution se $x, y, z$ nikalo!</li>
+          </ul>
+          <div class="teacher-tip">
+            <strong>Exam Trap Alert:</strong><br>
+            Matrix multiplication mein $AB \ne BA$ generally! Aur $(AB)^T = B^T A^T$, $(AB)^{-1} = B^{-1}A^{-1}$ — hamesha <strong>reverse order</strong> (socks-shoes rule: pehle shoes utaro, phir socks!).
+          </div>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE LABS 1 & 2 SIDE BY SIDE -->
+      <div class="split-grid">
+        <!-- Lab 1: Truth Table Explorer -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 1 · Ch 1 Logic</span>
+            <span class="stamp stamp-yellow">July 2023 PYQ · 3 Marks</span>
+          </div>
+          <div class="viz-title">Truth Table Equivalence Verifier</div>
+          <p style="font-size: 0.92rem;">
+            Pattern choose karo aur "Step Next Row" dabake dekho LHS aur RHS columns kaise exact match karte hain:
+          </p>
+          <div class="btn-row" style="margin-bottom: var(--space-sm);">
+            <button type="button" class="btn btn-outline is-active" onclick="loadTruthPattern('dist', this)">Distributive (July 2023 PYQ)</button>
+            <button type="button" class="btn btn-outline" onclick="loadTruthPattern('demorgan', this)">De Morgan's Law</button>
+            <button type="button" class="btn btn-outline" onclick="loadTruthPattern('scert', this)">SCERT Check</button>
+          </div>
+          <div class="btn-row" style="margin-bottom: var(--space-sm);">
+            <button type="button" class="btn btn-primary" onclick="stepTruthRow()">Highlight Next Row</button>
+            <button type="button" class="btn btn-secondary" onclick="showAllTruthRows()">Show Full Table</button>
+          </div>
+          <div id="truth-table-output" class="riso-table-wrap"></div>
+          <p id="truth-verdict" class="kicker-magenta" style="margin-top: var(--space-sm); margin-bottom: 0;"></p>
+        </div>
+
+        <!-- Lab 2: Matrix Reduction Stepper -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 2 · Ch 2 Matrices</span>
+            <span class="stamp stamp-yellow">July 2023 PYQ · 4 Marks</span>
+          </div>
+          <div class="viz-title">Method of Reduction Step-by-Step</div>
+          <p style="font-size: 0.92rem;">
+            Solve: $x + y + z = 1$, $2x + 3y + 2z = 2$, $x + y + 2z = 4$. Button dabake dekho row operations kaise $A$ ko upper triangular banate hain!
+          </p>
+          <div class="btn-row" style="margin-bottom: var(--space-sm);">
+            <button type="button" class="btn btn-outline" onclick="setMatrixStep(0)">Step 1: Write AX = B</button>
+            <button type="button" class="btn btn-outline" onclick="setMatrixStep(1)">Step 2: R2 &amp; R3 Ops</button>
+            <button type="button" class="btn btn-primary" onclick="setMatrixStep(2)">Step 3: Back-Solve</button>
+          </div>
+          <div id="matrix-step-display" class="board-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 3: PART I — CALCULUS POWERHOUSE (42 MARKS) -->
+    <section id="part1-calculus" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Part I · Chapters 3 to 8 · 42 Marks (52% of Part I!)</span>
+        <h2 class="misregister section-title">Calculus: Derivatives, Integrals &amp; Diff. Equations</h2>
+      </div>
+
+      <div class="chapter-grid" style="margin-bottom: var(--space-lg);">
+        <!-- Ch 3: Differentiation -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 3. Differentiation</h3>
+            <span class="stamp">7 Marks</span>
+          </div>
+          <p>
+            Derivative $\frac{dy}{dx}$ ka matlab simple hai: <strong>instant rate of change</strong>. Jaise bike ka speedometer har second speed dikhata hai!
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Composite (Chain Rule):</strong> $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$. Bahar se andar peel karo jaise pyaz (onion)!</li>
+            <li><strong>Inverse Functions:</strong> $\frac{dx}{dy} = \frac{1}{dy/dx}$ (provided $dy/dx \ne 0$).</li>
+            <li><strong>Logarithmic:</strong> Jab variable ke power mein variable ho (e.g. $x^x, t^t$) ya bada product/quotient ho, dono side $\log$ lo!</li>
+            <li><strong>Implicit &amp; Parametric:</strong> Implicit mein $y$ ka derivative karte waqt $\frac{dy}{dx}$ multiply karna mat bhoolo. Parametric ($x=f(t), y=g(t)$): $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$.</li>
+            <li><strong>Second Order:</strong> $\frac{d^2y}{dx^2} = \frac{d}{dx}\left(\frac{dy}{dx}\right)$.</li>
+          </ul>
+          <details class="step-drawer">
+            <summary>July 2023 PYQs Solved (Implicit + Parametric)</summary>
+            <p style="margin-top: var(--space-sm);">
+              <strong>PYQ A (3M):</strong> If $x^7 \cdot y^9 = (x+y)^{16}$, find $\frac{dy}{dx}$.<br>
+              <em>Step 1:</em> Take $\log$ on both sides: $7\log x + 9\log y = 16\log(x+y)$.<br>
+              <em>Step 2:</em> Diff. w.r.t. $x$: $\frac{7}{x} + \frac{9}{y}\frac{dy}{dx} = \frac{16}{x+y}\left(1 + \frac{dy}{dx}\right)$.<br>
+              <em>Step 3:</em> Group $\frac{dy}{dx}$ terms: $\left(\frac{9}{y} - \frac{16}{x+y}\right)\frac{dy}{dx} = \frac{16}{x+y} - \frac{7}{x} \implies \frac{9x-7y}{y(x+y)}\frac{dy}{dx} = \frac{9x-7y}{x(x+y)} \implies \mathbf{\frac{dy}{dx} = \frac{y}{x}}$.<br>
+              <em>Shortcut Check:</em> $x^m y^n = (x+y)^{m+n}$ ka answer hamesha $y/x$ aata hai!
+            </p>
+            <p>
+              <strong>PYQ B (July 2023, 3M):</strong> $x = t \cdot \log t,\; y = t^t \implies$ show $\frac{dy}{dx} - y = 0$.<br>
+              $\frac{dx}{dt} = 1 + \log t$. Taking $\log y = t\log t \implies \frac{1}{y}\frac{dy}{dt} = 1 + \log t \implies \frac{dy}{dt} = y(1 + \log t)$.<br>
+              So $\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = y \implies \mathbf{\frac{dy}{dx} - y = 0}$.
+            </p>
+          </details>
+        </article>
+
+        <!-- Ch 4: Applications of Derivatives -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 4. Applications of Derivatives</h3>
+            <span class="stamp">9 Marks</span>
+          </div>
+          <p>
+            Commerce students ke liye sabse practical chapter! Ismein hum business ka <strong>Max Profit</strong>, <strong>Min Cost</strong> aur <strong>Elasticity of Demand</strong> nikalte hain.
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Increasing / Decreasing:</strong> $f'(x) > 0 \implies$ Increasing; $f'(x) < 0 \implies$ Decreasing. (SCERT Activity: $f(x) = x + \frac{1}{x} \implies f'(x) = 1 - \frac{1}{x^2} < 0 \implies x \in (-1, 1) - \{0\}$).</li>
+            <li><strong>Maxima &amp; Minima (Second Derivative Test):</strong> Step 1: $f'(x) = 0$ se stationary points nikalo. Step 2: $f''(x) < 0 \implies$ <strong>Maxima</strong>; $f''(x) > 0 \implies$ <strong>Minima</strong>. (Ulta lagta hai na? Yaad rakho: Negative = sad face $\cap$ = peak = Maximum!).</li>
+            <li><strong>Economics Formulas:</strong> Revenue $R = p \cdot D$, Profit $\pi = R - C$. Marginal Cost $MC = \frac{dC}{dx}$, Marginal Revenue $MR = \frac{dR}{dx}$.</li>
+            <li><strong>Elasticity of Demand:</strong> $\eta = -\frac{p}{D}\frac{dD}{dp}$. Relation: $MR = AR\left(1 - \frac{1}{\eta}\right)$.</li>
+            <li><strong>Income &amp; Expenditure:</strong> $MPC = \frac{dE_c}{dI}$, $MPS = 1 - MPC$, $APC = \frac{E_c}{I}$, $APS = 1 - APC$.</li>
+          </ul>
+          <details class="step-drawer">
+            <summary>July 2023 PYQ: Elasticity at p = 4 (4 Marks)</summary>
+            <p style="margin-top: var(--space-sm);">
+              Given $D = \frac{p+6}{p-3}$, find $\eta$ at $p = 4$.<br>
+              $\frac{dD}{dp} = \frac{(p-3)(1) - (p+6)(1)}{(p-3)^2} = \frac{-9}{(p-3)^2}$.<br>
+              At $p=4$: $D = \frac{10}{1} = 10$ and $\frac{dD}{dp} = -9$.<br>
+              $\eta = -\frac{p}{D}\frac{dD}{dp} = -\frac{4}{10}(-9) = \mathbf{3.6}$.
+            </p>
+          </details>
+        </article>
+
+        <!-- Ch 5, 6, 7: Integration Block -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 5, 6 &amp; 7. Integration &amp; Area</h3>
+            <span class="stamp">7 + 5 + 4 = 16M</span>
+          </div>
+          <p>
+            Integration = Derivative ka exact reverse gear! Indefinite mein <strong>$+c$</strong> lagana kabhi mat bhoolo (warna half mark kat jaata hai!).
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Ch 5 Methods (7M):</strong> Substitution ($\int \frac{f'(x)}{f(x)}dx = \log|f(x)| + c$), <strong>By Parts</strong> ($\int u \cdot v\,dx = u\int v\,dx - \int(u' \int v\,dx)dx$ — order choose karne ke liye <strong>LIATE</strong>: Log, Inverse, Algebraic, Trig, Exponential), aur Partial Fractions.</li>
+            <li><strong>Ch 6 Definite Integration (5M):</strong> Fundamental Theorem: $\int_a^b f(x)dx = F(b) - F(a)$. Star Property: $\int_a^b f(x)dx = \int_a^b f(a+b-x)dx$.</li>
+            <li><strong>Ch 7 Applications / Area (4M):</strong> Area under curve $y=f(x)$ from $x=a$ to $b$ is $A = \left|\int_a^b y\,dx\right|$.</li>
+          </ul>
+          <details class="step-drawer">
+            <summary>July 2023 PYQs: King Property &amp; Area</summary>
+            <p style="margin-top: var(--space-sm);">
+              <strong>Activity (4M):</strong> $I = \int_1^3 \frac{\sqrt[3]{x+5}}{\sqrt[3]{x+5} + \sqrt[3]{9-x}}\,dx$.<br>
+              Apply King's Property $\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx$ with $a+b = 4$ (so $x \to 4-x$):<br>
+              $I = \int_1^3 \frac{\sqrt[3]{9-x}}{\sqrt[3]{9-x}+\sqrt[3]{x+5}}\,dx$. Adding both equations: $2I = \int_1^3 1\,dx = [x]_1^3 = 3 - 1 = 2 \implies \mathbf{I = 1}$.<br><br>
+              <strong>Area PYQ (July 2023, 3M):</strong> Area bounded by $y = x^2$, X-axis, $x = 1$, $x = 4$.<br>
+              $A = \int_1^4 x^2\,dx = \left[\frac{x^3}{3}\right]_1^4 = \frac{64 - 1}{3} = \frac{63}{3} = \mathbf{21\text{ sq. units}}$.
+            </p>
+          </details>
+        </article>
+
+        <!-- Ch 8: Differential Equations -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 8. Differential Equations</h3>
+            <span class="stamp">10 Marks (#2!)</span>
+          </div>
+          <p>
+            Part I ka sabse bada chapter! Jismein equation mein derivatives ($\frac{dy}{dx}, \frac{d^2y}{dx^2}$) shamil hon.
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Order vs Degree:</strong> Highest derivative = <strong>Order</strong>. Us highest derivative ka power (after removing fractions &amp; radicals!) = <strong>Degree</strong>.</li>
+            <li><strong>Formation:</strong> Jitne arbitrary constants ($a, b$), utni baar differentiate karke unhe eliminate karo!</li>
+            <li><strong>3 Solution Methods:</strong> (1) <strong>Variable Separable:</strong> $x$ ek taraf, $y$ doosri taraf. (2) <strong>Homogeneous:</strong> Put $y = vx \implies \frac{dy}{dx} = v + x\frac{dv}{dx}$. (3) <strong>Linear D.E.:</strong> $\frac{dy}{dx} + Py = Q \implies \text{I.F.} = e^{\int P\,dx}$, Solution: $y \cdot (\text{I.F.}) = \int Q \cdot (\text{I.F.})\,dx + c$.</li>
+            <li><strong>Applications:</strong> Population/Bacterial growth ($\frac{dP}{dt} = kP$), Radioactive decay ($\frac{dN}{dt} = -kN$), Newton's Law of Cooling ($\frac{d\theta}{dt} = -k(\theta - \theta_0)$).</li>
+          </ul>
+          <details class="step-drawer">
+            <summary>July 2023 PYQ: Homogeneous D.E. (4 Marks)</summary>
+            <p style="margin-top: var(--space-sm);">
+              Solve $x^2 y\,dx - (x^3 + y^3)\,dy = 0 \implies \frac{dy}{dx} = \frac{x^2 y}{x^3 + y^3}$.<br>
+              Put $y = vx \implies v + x\frac{dv}{dx} = \frac{v}{1+v^3} \implies x\frac{dv}{dx} = \frac{-v^4}{1+v^3}$.<br>
+              Separating: $\left(v^{-4} + v^{-1}\right)dv = -\frac{dx}{x}$.<br>
+              Integrating: $-\frac{1}{3v^3} + \log|v| = -\log|x| + c \implies \mathbf{\log|y| - \frac{x^3}{3y^3} = c}$.
+            </p>
+          </details>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE LABS 3 & 4 -->
+      <div class="split-grid">
+        <!-- Lab 3: Profit Maximization Visualizer -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 3 · Ch 4 App. of Derivatives</span>
+            <span class="stamp stamp-yellow">July 2023 PYQ · 4 Marks</span>
+          </div>
+          <div class="viz-title">Profit Maximization Curve ($x$ units)</div>
+          <p style="font-size: 0.92rem;">
+            Cost $C(x) = x^2 + 60x + 50$, Price $p = 180 - x$. Slider hilake dekho kis production unit $x$ par Profit $\pi'(x) = 0$ aur Profit max hota hai!
+          </p>
+          <div class="field-group" style="margin-bottom: var(--space-sm);">
+            <label class="field-label" for="slider-units">Production Units (x): <span id="units-readout">30</span> units</label>
+            <input id="slider-units" class="riso-range" type="range" min="0" max="60" value="30" oninput="updateProfitLab(this.value)">
+          </div>
+          <div id="profit-chart" class="chart-box" style="min-height: 250px;"></div>
+          <div id="profit-stats" class="board-box" style="margin-top: var(--space-sm); font-family: var(--font-label); font-size: 0.88rem;"></div>
+        </div>
+
+        <!-- Lab 4: Definite Integral Area -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 4 · Ch 7 App. of Definite Int.</span>
+            <span class="stamp stamp-yellow">July 2023 PYQ · 3 Marks</span>
+          </div>
+          <div class="viz-title">Area Under $y = x^2$ Explorer</div>
+          <p style="font-size: 0.92rem;">
+            Lower limit $a$ aur upper limit $b$ set karo ($a=1, b=4$ July 2023 PYQ hai!). Shaded area dekho:
+          </p>
+          <div class="controls-row" style="margin-bottom: var(--space-sm);">
+            <div class="field-group">
+              <label class="field-label" for="slider-a">Lower Limit (a): <span id="val-a">1</span></label>
+              <input id="slider-a" class="riso-range" type="range" min="0" max="3" step="0.5" value="1" oninput="updateAreaLab()">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="slider-b">Upper Limit (b): <span id="val-b">4</span></label>
+              <input id="slider-b" class="riso-range" type="range" min="1" max="5" step="0.5" value="4" oninput="updateAreaLab()">
+            </div>
+          </div>
+          <div id="area-chart" class="chart-box" style="min-height: 250px;"></div>
+          <div id="area-stats" class="board-box" style="margin-top: var(--space-sm); font-family: var(--font-label); font-size: 0.88rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 4: PART II — COMMERCIAL MATH & FINANCE -->
+    <section id="part2-finance" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Part II · Chapters 1 &amp; 2 · 10 Marks · Real Business Math</span>
+        <h2 class="misregister section-title">Commission, Brokerage, Discount, Insurance &amp; Annuity</h2>
+      </div>
+
+      <div class="split-grid">
+        <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+          <!-- Ch 1 -->
+          <article class="chapter-card">
+            <div class="chapter-top">
+              <h3 class="subhead">Ch 1. Commission, Brokerage &amp; Discount</h3>
+              <span class="stamp">6 Marks</span>
+            </div>
+            <ul class="subpoints-list">
+              <li><strong>Middlemen Definitions (1M Objective):</strong> <em>Commission Agent</em> (buys/sells for principal), <em>Broker</em> (brings buyer-seller together without holding goods, charges Brokerage from both), <em>Factor</em> (holds goods in own name), <em>Del Credere Agent</em> (gives guarantee of credit sales recovery, gets extra del credere commission!), <em>Auctioneer</em>.</li>
+              <li><strong>Trade vs Cash Discount:</strong> Pehle List/Catalogue Price par <strong>Trade Discount (TD)</strong> milta hai $\to$ Invoice Price aata hai. Phir jaldi payment par Invoice Price par <strong>Cash Discount (CD)</strong> milta hai $\to$ Net Price! (<em>March 2022 PYQ:</em> Marked ₹1,600, 25% TD $\to$ 1200, phir 5% CD $\to$ <strong>₹1,140</strong>).</li>
+              <li><strong>Bill of Exchange Math:</strong> Face Value = Sum Due (<strong>SD</strong>). <strong>Nominal Due Date</strong> + <strong>3 days grace</strong> = <strong>Legal Due Date</strong> (March 2023 Fill in the Blank!).</li>
+              <li><strong>4 Golden Bill Formulas:</strong>
+                $TD = \frac{PW \cdot n \cdot r}{100}$, $SD = PW + TD = PW\left(1 + \frac{nr}{100}\right)$, $BD = \frac{SD \cdot n \cdot r}{100}$, Cash Value $CV = SD - BD$, <strong>Banker's Gain</strong> $BG = BD - TD = \frac{TD \cdot n \cdot r}{100}$ (Simple Interest on TD!).
+              </li>
+            </ul>
+            <details class="step-drawer">
+              <summary>June 2026 Activity PYQ: Cash vs Credit Commission (4 Marks)</summary>
+              <p style="margin-top: var(--space-sm);">
+                Rajesh gets 10% commission on cash sales and 8% on credit sales. Total sales = ₹50,000, Total commission = ₹4,400.<br>
+                Let Cash sales = $x$, then Credit sales = $50000 - x$.<br>
+                $0.10x + 0.08(50000 - x) = 4400 \implies 0.02x + 4000 = 4400 \implies 0.02x = 400 \implies \mathbf{x = ₹20,000}$ (Cash), Credit = <strong>₹30,000</strong>!
+              </p>
+            </details>
+          </article>
+
+          <!-- Ch 2 -->
+          <article class="chapter-card">
+            <div class="chapter-top">
+              <h3 class="subhead">Ch 2. Insurance &amp; Annuity</h3>
+              <span class="stamp">4 Marks</span>
+            </div>
+            <ul class="subpoints-list">
+              <li><strong>Types of Insurance:</strong> Life Insurance (protection + savings), General Insurance: <strong>Fire, Marine, Accident</strong>.</li>
+              <li><strong>Claim Formula (Indemnity Principle):</strong> Insurance company loss ka poora paisa tabhi deti hai jab full policy li ho! Warna proportional milta hai: $\text{Claim} = \frac{\text{Policy Value}}{\text{Property Value}} \times \text{Loss}$.</li>
+              <li><strong>Annuity (SIP / EMI type equal instalments):</strong> Let $i = \frac{r}{100}$ per period.<br>
+                <strong>Immediate Annuity</strong> (payment at <em>end</em> of period): Future Value $A = \frac{C}{i}[(1+i)^n - 1]$, Present Value $P = \frac{C}{i}[1 - (1+i)^{-n}]$.<br>
+                <strong>Annuity Due</strong> (payment at <em>start</em> of period): $A' = A(1+i)$, $P' = P(1+i)$.</li>
+              <li><strong>Sinking Fund:</strong> Future asset replacement ke liye banaya gaya fund — uses Future Value of Annuity formula!</li>
+            </ul>
+            <div class="teacher-tip">
+              <strong>March 2023 PYQ (3 Marks):</strong> Insurance = ₹4,00,000, Premium rate = ₹35 per ₹1,000 p.a., Commission = 15%.<br>
+              Premium $= \frac{400000}{1000} \times 35 = ₹14,000$. Commission $= 15\% \text{ of } 14000 = \mathbf{₹2,100}$!
+            </div>
+          </article>
+        </div>
+
+        <!-- INTERACTIVE LAB 5: BILL DISCOUNTING CALCULATOR -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 5 · Ch 1 Bills &amp; Discounts</span>
+            <span class="stamp stamp-yellow">Live Board Solver</span>
+          </div>
+          <div class="viz-title">Bill Discounting &amp; Banker's Gain Lab</div>
+          <p style="font-size: 0.92rem;">
+            Values badal ke dekho kaise PW, TD, BD, Cash Value aur Banker's Gain step-by-step calculate hote hain (Default preset: Target Exercise 1.2 — ₹10,920 due 6 months at 8% p.a.):
+          </p>
+          <div class="controls-row" style="margin-bottom: var(--space-md);">
+            <div class="field-group">
+              <label class="field-label" for="input-sd">Sum Due (SD in ₹)</label>
+              <input id="input-sd" class="riso-input" type="number" min="100" step="100" value="10920" oninput="updateBillCalc()">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="input-months">Period (Months)</label>
+              <input id="input-months" class="riso-input" type="number" min="1" max="36" value="6" oninput="updateBillCalc()">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="input-rate">Rate (% p.a.)</label>
+              <input id="input-rate" class="riso-input" type="number" min="1" max="30" step="0.5" value="8" oninput="updateBillCalc()">
+            </div>
+          </div>
+          <div id="bill-output" class="board-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 5: PART II — LINEAR REGRESSION, TIME SERIES & INDEX NUMBERS -->
+    <section id="part2-stats" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Part II · Chapters 3, 4 &amp; 5 · 22 Marks · Data &amp; Forecasting</span>
+        <h2 class="misregister section-title">Linear Regression, Time Series &amp; Index Numbers</h2>
+      </div>
+
+      <div class="chapter-grid" style="margin-bottom: var(--space-lg);">
+        <!-- Ch 3: Linear Regression -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 3. Linear Regression</h3>
+            <span class="stamp">8 Marks</span>
+          </div>
+          <p>
+            Correlation sirf batata hai ki $X$ aur $Y$ saath move karte hain ya nahi; <strong>Regression</strong> exact line ki equation deta hai taaki ek variable se doosre ko <em>predict</em> kar sakein!
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Line of $Y$ on $X$:</strong> $y - \bar{y} = b_{yx}(x - \bar{x})$, jahan $b_{yx} = r\frac{\sigma_y}{\sigma_x} = \frac{\sum(x-\bar{x})(y-\bar{y})}{\sum(x-\bar{x})^2}$.</li>
+            <li><strong>Line of $X$ on $Y$:</strong> $x - \bar{x} = b_{xy}(y - \bar{y})$, jahan $b_{xy} = r\frac{\sigma_x}{\sigma_y} = \frac{\sum(x-\bar{x})(y-\bar{y})}{\sum(y-\bar{y})^2}$.</li>
+            <li><strong>4 Super Properties (Exam Favorites!):</strong><br>
+              1. $r = \pm\sqrt{b_{yx}\cdot b_{xy}}$ (Sign wahi hoga jo $b_{yx}$ aur $b_{xy}$ ka hai — dono ka sign hamesha same hota hai!).<br>
+              2. $b_{yx} \cdot b_{xy} = r^2 \le 1$. (Agar ek $>1$, toh doosra pakka $<1$ hoga!).<br>
+              3. Dono lines hamesha <strong>$(\bar{x}, \bar{y})$</strong> par intersect karti hain!</li>
+          </ul>
+          <details class="step-drawer">
+            <summary>March 2023 PYQ Solved (3 Marks)</summary>
+            <p style="margin-top: var(--space-sm);">
+              Given $\sum(x-\bar{x})^2 = 1200$, $\sum(y-\bar{y})^2 = 300$, $\sum(x-\bar{x})(y-\bar{y}) = -250$.<br>
+              (a) $b_{yx} = \frac{-250}{1200} = \mathbf{-\frac{5}{24}}$<br>
+              (b) $b_{xy} = \frac{-250}{300} = \mathbf{-\frac{5}{6}}$<br>
+              (c) $r = -\sqrt{\left(-\frac{5}{24}\right)\left(-\frac{5}{6}\right)} = -\sqrt{\frac{25}{144}} = \mathbf{-\frac{5}{12}}$ (Negative kyunki $b_{yx}, b_{xy} < 0$!).
+            </p>
+          </details>
+        </article>
+
+        <!-- Ch 4: Time Series -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 4. Time Series</h3>
+            <span class="stamp">7 Marks</span>
+          </div>
+          <p>
+            Time ke saath arrange kiya data (e.g. yearly sales). Ismein 4 components hote hain: <strong>Secular Trend ($T$)</strong>, <strong>Seasonal ($S$)</strong>, <strong>Cyclical ($C$)</strong>, aur <strong>Irregular ($I$)</strong>.
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Models:</strong> Additive: $Y = T + S + C + I$; Multiplicative: $Y = T \times S \times C \times I$.</li>
+            <li><strong>Moving Averages:</strong> 3-yearly mein pehla/aakhri 1 year blank; 5-yearly mein pehle 2 aur aakhri 2 years blank! 4-yearly mein <em>centering</em> karni padti hai.</li>
+            <li><strong>Method of Least Squares:</strong> Trend line $y_t = a + bx_t$. Agar $n$ odd ho toh middle year par $x_t = 0$ lo ($\dots,-2,-1,0,1,2\dots$), taaki $\sum x_t = 0$, aur $a = \frac{\sum y_t}{n}$, $b = \frac{\sum x_t y_t}{\sum x_t^2}$!</li>
+          </ul>
+          <div class="teacher-tip">
+            <strong>June 2026 PYQ Tip:</strong> 1975 se 1983 ($n=9$, odd!) diya tha — middle year 1979 ko $x=0$ maano, table 2 minute mein solve ho jaata hai!
+          </div>
+        </article>
+
+        <!-- Ch 5: Index Numbers -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 5. Index Numbers</h3>
+            <span class="stamp">7 Marks</span>
+          </div>
+          <p>
+            Mehangai ya price changes measure karne ka economic barometer! Base year = $0$ ($p_0, q_0$), Current year = $1$ ($p_1, q_1$).
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Laspeyre's $P_{01}(L)$:</strong> $\frac{\sum p_1 q_0}{\sum p_0 q_0} \times 100$ (Trick: <strong>L = Last/Base qty $q_0$</strong>).</li>
+            <li><strong>Paasche's $P_{01}(P)$:</strong> $\frac{\sum p_1 q_1}{\sum p_0 q_1} \times 100$ (Trick: <strong>P = Present qty $q_1$</strong>).</li>
+            <li><strong>Dorbish-Bowley's $P_{01}(D\text{-}B)$:</strong> $\frac{P_{01}(L) + P_{01}(P)}{2}$ (Arithmetic Mean — March 2022 True/False trap!).</li>
+            <li><strong>Fisher's Ideal $P_{01}(F)$:</strong> $\sqrt{P_{01}(L) \times P_{01}(P)}$ (Geometric Mean! March 2022 PYQ: $L=121, P=100 \implies F = \sqrt{12100} = \mathbf{110}$).</li>
+            <li><strong>Marshall-Edgeworth:</strong> $\frac{\sum p_1(q_0+q_1)}{\sum p_0(q_0+q_1)} \times 100$. <strong>Walsh's:</strong> $\frac{\sum p_1\sqrt{q_0 q_1}}{\sum p_0\sqrt{q_0 q_1}} \times 100$ (March 2023 PYQ!).</li>
+            <li><strong>Cost of Living Index (CLI):</strong> Aggregative Expenditure $= \frac{\sum p_1 q_0}{\sum p_0 q_0}\times 100$; Family Budget $= \frac{\sum I W}{\sum W}$.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE LAB 6: TIME SERIES VISUALIZER -->
+      <div class="viz-frame">
+        <div class="split-grid-wide">
+          <div>
+            <div class="board-box-header">
+              <span>Interactive Lab 6 · Ch 4 Time Series</span>
+              <span class="stamp stamp-yellow">March 2023 PYQ Data · 3 Marks</span>
+            </div>
+            <div class="viz-title">Moving Averages &amp; Trend Line Visualizer</div>
+            <p style="font-size: 0.92rem;">
+              Ye actual March 2023 Board Paper ka Gross Capital Formation data hai (1966–1975). Niche ke buttons se trend layers on/off karke dekho 5-yearly moving average kaise zig-zag ko smooth karta hai!
+            </p>
+            <div class="btn-row" style="margin-bottom: var(--space-md);">
+              <button type="button" id="btn-ts-ma5" class="btn btn-outline is-active" onclick="toggleTSLayer('ma5', this)">5-Yearly MA (PYQ)</button>
+              <button type="button" id="btn-ts-ma3" class="btn btn-outline" onclick="toggleTSLayer('ma3', this)">3-Yearly MA</button>
+              <button type="button" id="btn-ts-ls" class="btn btn-outline" onclick="toggleTSLayer('ls', this)">Least Squares Line</button>
+            </div>
+            <div id="ts-table-summary" class="riso-table-wrap"></div>
+          </div>
+          <div>
+            <div id="timeseries-chart" class="chart-box" style="min-height: 320px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 6: PART II — LPP, ASSIGNMENT & SEQUENCING, PROBABILITY -->
+    <section id="part2-or-prob" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Part II · Chapters 6, 7 &amp; 8 · 26 Marks (Highest Scoring Block!)</span>
+        <h2 class="misregister section-title">Linear Programming, Assignment &amp; Probability</h2>
+      </div>
+
+      <div class="chapter-grid" style="margin-bottom: var(--space-lg);">
+        <!-- Ch 6: LPP -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 6. Linear Programming (LPP)</h3>
+            <span class="stamp">6 Marks</span>
+          </div>
+          <p>
+            Limited resources (hours, money, raw material) mein <strong>Profit Maximize</strong> ya <strong>Cost Minimize</strong> karne ki technique!
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Components:</strong> Decision variables ($x, y$), Objective Function ($Z = ax + by$), Constraints (inequations), Non-negativity ($x \ge 0, y \ge 0$ $\implies$ 1st Quadrant!).</li>
+            <li><strong>Graphical Method Steps:</strong> (1) Equations banao ($=$), (2) X aur Y intercepts nikalo, (3) Origin $(0,0)$ test karke shading side decide karo ($\le$ true = origin side, $\ge$ false = away), (4) Feasible Region ke corner points par $Z$ nikal ke Max/Min choose karo!</li>
+            <li><strong>Quadrant Rule (March 2023 PYQ):</strong> $x \ge 0, y \le 0$ lies in <strong>4th Quadrant</strong>!</li>
+          </ul>
+        </article>
+
+        <!-- Ch 7: Assignment & Sequencing -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 7. Assignment &amp; Sequencing</h3>
+            <span class="stamp">9 Marks (#3!)</span>
+          </div>
+          <p>
+            100% scoring chapter! Method fix hai, calculation simple subtraction aur comparison hai.
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Hungarian Method (Assignment):</strong> 1. Row min subtract karo. 2. Col min subtract karo. 3. Min horizontal/vertical lines se saare zeros cover karo. 4. Agar lines $= n$, assign karo! Agar lines $< n$, toh smallest uncovered $k$ ko uncovered se minus aur intersection mein plus karo.</li>
+            <li><strong>4 Special Cases:</strong> Unbalanced (add dummy row/col of 0s), <strong>Maximization</strong> (subtract all elements from <strong>LARGEST</strong> element — March 2022 False trap!), Restricted (put $\infty$), Alternative solution.</li>
+            <li><strong>Sequencing ($n$ Jobs, 2 Machines $A, B$):</strong> Johnson's Rule: sabse chhota time dhoondho — agar $A$ mein hai toh <strong>aage (left)</strong> rakho, agar $B$ mein hai toh <strong>peeche (right)</strong>!</li>
+            <li><strong>3 Machines ($A, B, C$):</strong> Condition check: $\min A \ge \max B$ OR $\min C \ge \max B$. Phir $G = A + B$ aur $H = B + C$ banake 2-machine rule lagao!</li>
+          </ul>
+        </article>
+
+        <!-- Ch 8: Probability Distributions -->
+        <article class="chapter-card">
+          <div class="chapter-top">
+            <h3 class="subhead">Ch 8. Probability Distributions</h3>
+            <span class="stamp">11 Marks (#1!)</span>
+          </div>
+          <p>
+            Poore HSC Commerce Maths paper ka <strong>sabse bada chapter (11 marks!)</strong>. Ismein 3 pillars hain:
+          </p>
+          <ul class="subpoints-list">
+            <li><strong>Discrete r.v. (p.m.f.):</strong> $p(x_i) \ge 0$ aur $\sum p(x_i) = 1$ (Jan 2023 PYQ!). $E(X) = \sum x_i p_i$, $Var(X) = \sum x_i^2 p_i - [E(X)]^2$. c.d.f. $F(x) = P(X \le x)$ (Last value par $F = 1$!).</li>
+            <li><strong>Continuous r.v. (p.d.f.):</strong> $\int_{-\infty}^{\infty} f(x)dx = 1$.</li>
+            <li><strong>Binomial $X \sim B(n, p)$:</strong> Fixed $n$ trials, $p+q=1$. $P(X=x) = \binom{n}{x}p^x q^{n-x}$. <strong>Mean $E(X) = np$</strong>, <strong>$Var(X) = npq$</strong>. (June 2026 PYQ: 4 coin/die throws!).</li>
+            <li><strong>Poisson $X \sim P(m)$:</strong> Rare events ($n$ large, $p$ tiny, $m = np$). $P(X=x) = \frac{e^{-m}m^x}{x!}$. <strong>Mean $= Var = m$</strong>! (March 2022 Trap: $P(X=1)=P(X=2) \implies m = \frac{m^2}{2} \implies \mathbf{m = 2}$, NOT 1!).</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE LABS 7, 8, 9 -->
+      <div class="split-grid" style="margin-bottom: var(--space-lg);">
+        <!-- Lab 7: LPP Plotter -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 7 · Ch 6 LPP</span>
+            <span class="stamp stamp-yellow">March 2023 PYQ · 4 Marks</span>
+          </div>
+          <div class="viz-title">LPP Feasible Region &amp; Corner Tester</div>
+          <p style="font-size: 0.92rem;">
+            Maximize $Z = 4x + 6y$ s.t. $3x + 2y \le 12,\; x + y \ge 4,\; x,y \ge 0$. Shaded region ke kisi bhi corner point par click karke $Z$ check karo!
+          </p>
+          <div class="btn-row" style="margin-bottom: var(--space-sm);">
+            <button type="button" class="btn btn-outline" onclick="selectLPPCorner('A')">Corner A (4, 0)</button>
+            <button type="button" class="btn btn-outline" onclick="selectLPPCorner('C')">Corner C (0, 4)</button>
+            <button type="button" class="btn btn-primary" onclick="selectLPPCorner('B')">Corner B (0, 6)</button>
+          </div>
+          <div id="lpp-chart" class="chart-box" style="min-height: 250px;"></div>
+          <div id="lpp-result" class="board-box" style="margin-top: var(--space-sm); font-family: var(--font-label); font-size: 0.88rem;"></div>
+        </div>
+
+        <!-- Lab 8: Hungarian Assignment Stepper -->
+        <div class="viz-frame">
+          <div class="board-box-header">
+            <span>Interactive Lab 8 · Ch 7 Assignment</span>
+            <span class="stamp stamp-yellow">March 2022 PYQ · 3 Marks</span>
+          </div>
+          <div class="viz-title">Hungarian Method Animated Stepper</div>
+          <p style="font-size: 0.92rem;">
+            Jobs P, Q, R, S on Machines I, II, III, IV (March 2022 Board Paper). Har step click karke dekho kaise zero assignment lock hota hai:
+          </p>
+          <div class="btn-row" style="margin-bottom: var(--space-sm);">
+            <button type="button" class="btn btn-outline is-active" onclick="setAssignStep(0, this)">1. Cost Matrix</button>
+            <button type="button" class="btn btn-outline" onclick="setAssignStep(1, this)">2. Row &amp; Col Min</button>
+            <button type="button" class="btn btn-primary" onclick="setAssignStep(2, this)">3. Optimal Assign</button>
+          </div>
+          <div id="assign-matrix-box"></div>
+        </div>
+      </div>
+
+      <!-- Lab 9: Binomial Simulator -->
+      <div class="viz-frame">
+        <div class="split-grid-wide">
+          <div>
+            <div class="board-box-header">
+              <span>Interactive Lab 9 · Ch 8 Probability</span>
+              <span class="stamp stamp-yellow">June 2026 PYQ Preset</span>
+            </div>
+            <div class="viz-title">Binomial Distribution $B(n, p)$ Bar Animator</div>
+            <p style="font-size: 0.92rem;">
+              Trials $n$ aur success probability $p$ adjust karo (Default: June 2026 PYQ — Die thrown $n=4$ times, odd number $p=0.5$). Dekho bars, Mean $E(X)=np$ aur $Var(X)=npq$ kaise shift hote hain!
+            </p>
+            <div class="controls-row" style="margin-bottom: var(--space-md);">
+              <div class="field-group">
+                <label class="field-label" for="slider-n">Trials (n): <span id="val-n">4</span></label>
+                <input id="slider-n" class="riso-range" type="range" min="2" max="10" step="1" value="4" oninput="updateBinomialLab()">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="slider-p">Prob (p): <span id="val-p">0.50</span></label>
+                <input id="slider-p" class="riso-range" type="range" min="0.1" max="0.9" step="0.05" value="0.5" oninput="updateBinomialLab()">
+              </div>
+            </div>
+            <div id="binomial-stats" class="board-box" style="font-family: var(--font-label); font-size: 0.88rem;"></div>
+          </div>
+          <div>
+            <div id="binomial-chart" class="chart-box" style="min-height: 270px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 7: CHECKLIST & INTERACTIVE RECALL TEST -->
+    <section id="recall-test" class="reveal">
+      <div class="section-header">
+        <span class="kicker-magenta">Step 7 · Mastery Tracker &amp; Personal Teacher Recall Test</span>
+        <h2 class="misregister section-title">Revision Checklist &amp; Board Recall Test</h2>
+      </div>
+
+      <!-- 16-Chapter Mastery Checklist -->
+      <div class="ink-block-yellow" style="margin-bottom: var(--space-xl);">
+        <div class="btn-row" style="justify-content: space-between; margin-bottom: var(--space-sm);">
+          <div>
+            <h3 class="subhead">16-Chapter Board Revision Tracker</h3>
+            <p style="margin-bottom: 0; font-size: 0.94rem;">Jo chapters revise ho jayein unhe tick karo — tumhari progress automatically save hoti rahegi!</p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" onclick="exportRevisionSummary()">Download Notes (.txt)</button>
+            <button type="button" id="btn-reset-all" class="btn btn-outline" onclick="handleResetProgress(this)">Reset Progress</button>
+          </div>
+        </div>
+        <div id="chapter-checklist" class="checklist-grid"></div>
+      </div>
+
+      <!-- 10-Question Interactive Recall Test -->
+      <div class="ink-block-blue" style="margin-bottom: var(--space-md);">
+        <div class="btn-row" style="justify-content: space-between; align-items: center;">
+          <div>
+            <h3 class="subhead">Teacher's Rapid Recall Test (10 Actual PYQs &amp; Trap Questions)</h3>
+            <p style="margin-bottom: 0; font-size: 0.94rem;">
+              Har question attempt karo — agar galti hui toh main Hinglish mein exact mistake point out karke correct method sikhaunga!
+            </p>
+          </div>
+          <div class="stamp stamp-navy" id="quiz-score-badge">Score: 0 / 10</div>
+        </div>
+      </div>
+
+      <div id="quiz-container" style="display: flex; flex-direction: column; gap: var(--space-lg);"></div>
+    </section>
+
+    <!-- FOOTER / SOURCES -->
+    <footer class="ink-panel-recessed" style="margin-top: var(--space-lg); font-size: 0.9rem;">
+      <p style="margin-bottom: var(--space-xs); font-weight: 700;">Sources &amp; Curriculum Grounding:</p>
+      <p style="margin-bottom: 0; color: var(--on-surface-variant);">
+        Maharashtra State Bureau of Textbook Production and Curriculum Research (Balbharati) Std. XII Commerce Mathematics &amp; Statistics Part I &amp; Part II Textbooks; MSBSHSE Subject Code 88 Chapter-wise &amp; Objective Blueprint; Maharashtra HSC Board Previous Question Papers (March 2022, January 2023, March 2023, July 2023, 2024–2026 Weightage Trends, June 2026); SCERT Maharashtra Question Bank; and HSC 2027 Sample Answer Book Presentation Rules.
+      </p>
+    </footer>
+
+  </main>
+
+  <api-shim></api-shim>
+
+  <script>
+    // =========================================================
+    // 1. DATA MODELS (All strings in backticks for safety)
+    // =========================================================
+    const WEIGHTAGE_DATA = [
+      { id: `p1-1`, part: `p1`, name: `Logic`, full: `Mathematical Logic`, marks: 8 },
+      { id: `p1-2`, part: `p1`, name: `Matrices`, full: `Matrices`, marks: 8 },
+      { id: `p1-3`, part: `p1`, name: `Diff.`, full: `Differentiation`, marks: 7 },
+      { id: `p1-4`, part: `p1`, name: `App. Deriv.`, full: `Applications of Derivatives`, marks: 9 },
+      { id: `p1-5`, part: `p1`, name: `Integration`, full: `Indefinite Integration`, marks: 7 },
+      { id: `p1-6`, part: `p1`, name: `Def. Int.`, full: `Definite Integration`, marks: 5 },
+      { id: `p1-7`, part: `p1`, name: `App. Int.`, full: `Applications of Definite Int.`, marks: 4 },
+      { id: `p1-8`, part: `p1`, name: `Diff. Eq.`, full: `Differential Equations`, marks: 10 },
+      { id: `p2-1`, part: `p2`, name: `Comm/Disc`, full: `Commission, Brokerage & Discount`, marks: 6 },
+      { id: `p2-2`, part: `p2`, name: `Insurance`, full: `Insurance and Annuity`, marks: 4 },
+      { id: `p2-3`, part: `p2`, name: `Regression`, full: `Linear Regression`, marks: 8 },
+      { id: `p2-4`, part: `p2`, name: `Time Series`, full: `Time Series`, marks: 7 },
+      { id: `p2-5`, part: `p2`, name: `Index No.`, full: `Index Numbers`, marks: 7 },
+      { id: `p2-6`, part: `p2`, name: `LPP`, full: `Linear Programming`, marks: 6 },
+      { id: `p2-7`, part: `p2`, name: `Assign/Seq`, full: `Assignment & Sequencing`, marks: 9 },
+      { id: `p2-8`, part: `p2`, name: `Prob. Dist.`, full: `Probability Distributions`, marks: 11 }
+    ];
+
+    const TRUTH_PATTERNS = {
+      dist: {
+        title: `p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r) [July 2023 PYQ]`,
+        headers: [`p`, `q`, `r`, `q ∨ r`, `LHS: p ∧ (q ∨ r)`, `p ∧ q`, `p ∧ r`, `RHS: (p ∧ q) ∨ (p ∧ r)`],
+        rows: [
+          [`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`],
+          [`T`, `T`, `F`, `T`, `T`, `T`, `F`, `T`],
+          [`T`, `F`, `T`, `T`, `T`, `F`, `T`, `T`],
+          [`T`, `F`, `F`, `F`, `F`, `F`, `F`, `F`],
+          [`F`, `T`, `T`, `T`, `F`, `F`, `F`, `F`],
+          [`F`, `T`, `F`, `T`, `F`, `F`, `F`, `F`],
+          [`F`, `F`, `T`, `T`, `F`, `F`, `F`, `F`],
+          [`F`, `F`, `F`, `F`, `F`, `F`, `F`, `F`]
+        ],
+        verdict: `Columns 5 and 8 are identical in all 8 rows! Hence verified: p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r).`
+      },
+      demorgan: {
+        title: `~(p ∧ q) ≡ ~p ∨ ~q [De Morgan's Law]`,
+        headers: [`p`, `q`, `p ∧ q`, `LHS: ~(p ∧ q)`, `~p`, `~q`, `RHS: ~p ∨ ~q`],
+        rows: [
+          [`T`, `T`, `T`, `F`, `F`, `F`, `F`],
+          [`T`, `F`, `F`, `T`, `F`, `T`, `T`],
+          [`F`, `T`, `F`, `T`, `T`, `F`, `T`],
+          [`F`, `F`, `F`, `T`, `T`, `T`, `T`]
+        ],
+        verdict: `Columns 4 and 7 match identically! Note: AND flips to OR when Negation enters the bracket.`
+      },
+      scert: {
+        title: `~p ∧ q ≡ (p ∨ q) ∧ ~p [SCERT Q-Bank]`,
+        headers: [`p`, `q`, `~p`, `LHS: ~p ∧ q`, `p ∨ q`, `RHS: (p ∨ q) ∧ ~p`],
+        rows: [
+          [`T`, `T`, `F`, `F`, `T`, `F`],
+          [`T`, `F`, `F`, `F`, `T`, `F`],
+          [`F`, `T`, `T`, `T`, `T`, `T`],
+          [`F`, `F`, `T`, `F`, `F`, `F`]
+        ],
+        verdict: `Columns 4 and 6 are identical! Only row 3 (F, T) gives True.`
+      }
+    };
+
+    const TS_PYQ = {
+      years: [1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975],
+      values: [20, 25, 25, 30, 35, 30, 45, 40, 55, 65],
+      ma5: [null, null, 27.0, 29.0, 33.0, 36.0, 41.0, 47.0, null, null],
+      ma3: [null, 23.3, 26.7, 30.0, 31.7, 36.7, 38.3, 46.7, 53.3, null],
+      ls: [16.6, 21.0, 25.4, 29.9, 34.3, 38.7, 43.1, 47.6, 52.0, 56.4]
+    };
+
+    const RECALL_QUESTIONS = [
+      {
+        id: `q1`,
+        tag: `Part I · Ch 3 Differentiation (July 2023 PYQ)`,
+        prompt: `If x^7 · y^9 = (x + y)^16, then what is dy/dx?`,
+        options: [`x / y`, `y / x`, `-y / x`, `16 / 7`],
+        correct: 1,
+        okMsg: `Sahi pakda! Jab bhi x^m · y^n = (x + y)^(m+n) dikhe, log leke differentiate karne par answer hamesha y / x hi aata hai. Board mein poore 3-mark steps zaroor dikhana!`,
+        errMsg: `Arre yaar, yeh board ka classic trap hai! x^7 · y^9 = (x + y)^16 mein powers ka sum 7 + 9 = 16 exact match karta hai. Log leke simplify karoge toh (9x - 7y) dono side se cancel hoke dy/dx = y / x bachta hai (not x/y or -y/x)!`
+      },
+      {
+        id: `q2`,
+        tag: `Part II · Ch 8 Probability (March 2022 PYQ)`,
+        prompt: `If X ~ P(m) (Poisson distribution) with P(X = 1) = P(X = 2), then the value of m is:`,
+        options: [`m = 1`, `m = 2`, `m = 0.5`, `m = 4`],
+        correct: 1,
+        okMsg: `Ekdam correct! P(X=1) = e^(-m)·m^1 / 1! aur P(X=2) = e^(-m)·m^2 / 2!. Equate karne par m = m^2/2 => m = 2!`,
+        errMsg: `Mistake pakdi gayi! March 2022 board mein ye True/False aaya tha ("m = 1" likha tha jo FALSE hai!). Formula lagao: (e^-m · m)/1! = (e^-m · m^2)/2! => 1 = m/2 => m = 2.`
+      },
+      {
+        id: `q3`,
+        tag: `Part II · Ch 5 Index Numbers (March 2022 PYQ)`,
+        prompt: `If Laspeyre's Index P01(L) = 121 and Paasche's Index P01(P) = 100, find Fisher's Ideal Index P01(F):`,
+        options: [`110.5`, `110`, `111`, `121`],
+        correct: 1,
+        okMsg: `Superb! Fisher = √(L × P) = √(121 × 100) = 11 × 10 = 110. Agar 110.5 nikala hota toh woh Dorbish-Bowley (arithmetic mean) hota!`,
+        errMsg: `Dhyan do! 110.5 Dorbish-Bowley's Index (L+P)/2 hai, Fisher nahi! Fisher's Ideal Index Geometric Mean hota hai: √(121 × 100) = 11 × 10 = 110.`
+      },
+      {
+        id: `q4`,
+        tag: `Part II · Ch 7 Assignment (March 2022 PYQ)`,
+        prompt: `To convert a MAXIMIZATION assignment problem into a minimization problem, we subtract all elements of the matrix from:`,
+        options: [`The smallest element`, `The largest element`, `Zero`, `Row average`],
+        correct: 1,
+        okMsg: `Shabaash! Maximization ko Minimization mein badalne ke liye har cell ko matrix ke LARGEST element se subtract karte hain!`,
+        errMsg: `Trap alert! March 2022 board mein "smallest element" wala statement FALSE tha! Agar smallest se minus karoge toh bada profit abhi bhi bada hi rahega. Hum sabse BADE (largest) element se minus karte hain taaki maximum profit zero ban jaye!`
+      },
+      {
+        id: `q5`,
+        tag: `Part II · Ch 1 Commission & Discount (March 2022 PYQ)`,
+        prompt: `A wholesaler allows 25% trade discount and 5% cash discount. What is the net price of an article marked at ₹1,600?`,
+        options: [`₹1,120`, `₹1,140`, `₹1,200`, `₹1,280`],
+        correct: 1,
+        okMsg: `Perfect calculation! 1600 ka 25% = 400 minus => Invoice Price = 1200. Phir 1200 par 5% = 60 minus => Net Price = ₹1,140!`,
+        errMsg: `Arre, aapne direct 30% (25+5) minus kar diya kya? Successive discounts kabhi seedha add nahi hote! Pehle ₹1,600 par 25% TD (₹400) minus karo = ₹1,200. Phir ₹1,200 par 5% CD (₹60) minus karo = ₹1,140.`
+      },
+      {
+        id: `q6`,
+        tag: `Part II · Ch 3 Linear Regression (March 2023 PYQ)`,
+        prompt: `If b_yx = -5/24 and b_xy = -5/6, then what is the correlation coefficient r between x and y?`,
+        options: [`+5/12`, `-5/12`, `-25/144`, `+25/144`],
+        correct: 1,
+        okMsg: `100% right! r = ±√(b_yx · b_xy) = ±√(25/144) = ±5/12. Kyunki dono regression coefficients negative hain, r bhi NEGATIVE (-5/12) hoga!`,
+        errMsg: `Sign rule bhool gaye! Square root ke baad 5/12 aata hai, lekin property kehti hai ki r, b_yx aur b_xy teeno ka SIGN same hota hai. Kyunki b_yx aur b_xy negative hain, r = -5/12 hoga!`
+      },
+      {
+        id: `q7`,
+        tag: `Part II · Ch 6 LPP (March 2023 PYQ)`,
+        prompt: `The graphical solution set of the inequations x ≥ 0 and y ≤ 0 lies in which quadrant?`,
+        options: [`First quadrant`, `Second quadrant`, `Third quadrant`, `Fourth quadrant`],
+        correct: 3,
+        okMsg: `Badiya! x positive (right side) aur y negative (neeche) sirf Fourth Quadrant mein hota hai!`,
+        errMsg: `Graph visualize karo! x ≥ 0 matlab Y-axis ke right mein, aur y ≤ 0 matlab X-axis ke neeche. Right + Neeche = Fourth Quadrant!`
+      },
+      {
+        id: `q8`,
+        tag: `Part I · Ch 7 App. of Definite Integration (July 2023 PYQ)`,
+        prompt: `Find the area bounded by the curve y = x^2, X-axis, x = 1 and x = 4:`,
+        options: [`20 sq. units`, `21 sq. units`, `63 sq. units`, `15 sq. units`],
+        correct: 1,
+        okMsg: `Bilkul sahi! ∫(1 to 4) x^2 dx = [x^3 / 3] from 1 to 4 = (64 - 1)/3 = 63/3 = 21 sq. units!`,
+        errMsg: `Integration formula check karo: ∫x^2 dx = x^3 / 3 hota hai (3 se divide karna mat bhoolo!). (4^3 - 1^3)/3 = (64 - 1)/3 = 63/3 = 21 sq. units.`
+      },
+      {
+        id: `q9`,
+        tag: `Part I · Ch 1 Mathematical Logic`,
+        prompt: `For p = True and q = False, which of the following compound statements has truth value FALSE?`,
+        options: [`p ∨ q`, `q → p`, `p → q`, `~q`],
+        correct: 2,
+        okMsg: `Yaad hai tumhe! p → q mein sirf T → F case hi FALSE hota hai. Baaki saare options True hain!`,
+        errMsg: `Conditional trick yaad karo: "T → F = F"! Yahan p = T aur q = F hai, isliye p → q False hoga, jabki q → p (F → T) True hota hai.`
+      },
+      {
+        id: `q10`,
+        tag: `Part II · Ch 1 Bills of Exchange (March 2023 PYQ)`,
+        prompt: `The date obtained by adding 3 days of grace to the nominal due date, by which the buyer is legally allowed to pay, is called:`,
+        options: [`Date of drawing`, `Date of discounting`, `Legal due date`, `Banker's date`],
+        correct: 2,
+        okMsg: `Correct! Nominal due date + 3 grace days = Legal Due Date!`,
+        errMsg: `Textbook definition check karo: Bill par likhe period ke baad Nominal Due Date aati hai, aur usmein 3 days of grace jodne par jo final date milti hai use Legal Due Date kehte hain.`
+      }
+    ];
+
+    // =========================================================
+    // 2. PERSISTENT STATE (notebookAppApi)
+    // =========================================================
+    let appState = {
+      completedChapters: [],
+      quizAnswers: {}
+    };
+
+    async function saveState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (e) {
+          // Ignore transient host errors
+        }
+      }
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const loaded = await window.notebookAppApi.getAppState();
+          if (loaded && typeof loaded === 'object') {
+            appState.completedChapters = Array.isArray(loaded.completedChapters) ? loaded.completedChapters : [];
+            appState.quizAnswers = (loaded.quizAnswers && typeof loaded.quizAnswers === 'object') ? loaded.quizAnswers : {};
+          }
+        } catch (e) {
+          // Use defaults
+        }
+      }
+
+      renderWeightageChart(`all`);
+      renderTruthTable(`dist`, -1);
+      setMatrixStep(0);
+      updateProfitLab(30);
+      updateAreaLab();
+      updateBillCalc();
+      renderTSChart();
+      selectLPPCorner(`B`);
+      setAssignStep(0, null);
+      updateBinomialLab();
+      renderChecklist();
+      renderQuiz();
+      setupScrollReveal();
+
+      if (typeof lucide !== 'undefined' && typeof lucide.createIcons === 'function') {
+        lucide.createIcons();
+      }
+      renderMathInElementSafe(document.body);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    function renderMathInElementSafe(el) {
+      if (!el || typeof renderMathInElement !== 'function') return;
+      try {
+        renderMathInElement(el, {
+          delimiters: [
+            { left: `$$`, right: `$$`, display: true },
+            { left: `$`, right: `$`, display: false },
+            { left: `\\(`, right: `\\)`, display: false },
+            { left: `\\[`, right: `\\]`, display: true }
+          ],
+          throwOnError: false
+        });
+      } catch (e) {
+        // Fallback smoothly
+      }
+    }
+
+    // =========================================================
+    // 3. SCROLL REVEAL
+    // =========================================================
+    function setupScrollReveal() {
+      const items = document.querySelectorAll('.reveal');
+      if (!items.length) return;
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      const obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      items.forEach(function (el) { obs.observe(el); });
+    }
+
+    // =========================================================
+    // 4. LAB 0: WEIGHTAGE BAR CHART
+    // =========================================================
+    function filterWeightage(mode, btn) {
+      if (btn && btn.parentElement) {
+        const siblings = btn.parentElement.querySelectorAll('.btn');
+        siblings.forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+      }
+      renderWeightageChart(mode);
+    }
+
+    function renderWeightageChart(mode) {
+      const container = document.getElementById('weightage-chart');
+      if (!container) return;
+
+      let list = WEIGHTAGE_DATA;
+      if (mode === `p1`) list = WEIGHTAGE_DATA.filter(function (d) { return d.part === `p1`; });
+      if (mode === `p2`) list = WEIGHTAGE_DATA.filter(function (d) { return d.part === `p2`; });
+      if (mode === `top`) list = WEIGHTAGE_DATA.filter(function (d) { return d.marks >= 8; });
+
+      const w = 540;
+      const rowH = 22;
+      const topPad = 14;
+      const h = topPad + list.length * rowH + 22;
+      const labelW = 92;
+      const maxBarW = w - labelW - 56;
+      const maxVal = 12;
+
+      let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Chapter Weightage Bar Chart">`;
+      svg += `<line x1="${labelW}" y1="${topPad - 4}" x2="${labelW}" y2="${h - 18}" stroke="var(--outline)" stroke-width="2" />`;
+
+      for (let t = 0; t <= 12; t += 3) {
+        const x = labelW + (t / maxVal) * maxBarW;
+        svg += `<line x1="${x}" y1="${topPad - 4}" x2="${x}" y2="${h - 18}" stroke="var(--outline-variant)" stroke-dasharray="3,3" stroke-width="1" />`;
+        svg += `<text x="${x}" y="${h - 4}" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface-variant)">${t}M</text>`;
+      }
+
+      list.forEach(function (d, idx) {
+        const y = topPad + idx * rowH;
+        const barW = (d.marks / maxVal) * maxBarW;
+        const fill = d.part === `p1` ? `var(--data-1)` : `var(--data-2)`;
+        const textColor = d.marks >= 9 ? `var(--tertiary)` : `var(--on-surface)`;
+        svg += `<text x="${labelW - 6}" y="${y + 13}" text-anchor="end" font-family="var(--font-label)" font-size="10.5" font-weight="700" fill="var(--on-surface)">${d.name}</text>`;
+        svg += `<rect class="overprint-mark" x="${labelW}" y="${y + 2}" width="${barW}" height="14" rx="2" fill="${fill}" />`;
+        svg += `<text x="${labelW + barW + 6}" y="${y + 13}" font-family="var(--font-label)" font-size="10.5" font-weight="700" fill="${textColor}">${d.marks}M</text>`;
+      });
+
+      svg += `</svg>`;
+      container.innerHTML = svg;
+    }
+
+    // =========================================================
+    // 5. LAB 1: TRUTH TABLE EXPLORER
+    // =========================================================
+    let currentTruthKey = `dist`;
+    let currentTruthRow = -1;
+
+    function loadTruthPattern(key, btn) {
+      currentTruthKey = key;
+      currentTruthRow = -1;
+      if (btn && btn.parentElement) {
+        btn.parentElement.querySelectorAll('.btn').forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+      }
+      renderTruthTable(key, -1);
+    }
+
+    function stepTruthRow() {
+      const pat = TRUTH_PATTERNS[currentTruthKey];
+      if (!pat) return;
+      currentTruthRow = (currentTruthRow + 1) % pat.rows.length;
+      renderTruthTable(currentTruthKey, currentTruthRow);
+    }
+
+    function showAllTruthRows() {
+      currentTruthRow = 99;
+      renderTruthTable(currentTruthKey, 99);
+    }
+
+    function renderTruthTable(key, activeRow) {
+      const pat = TRUTH_PATTERNS[key];
+      const out = document.getElementById('truth-table-output');
+      const verdict = document.getElementById('truth-verdict');
+      if (!pat || !out || !verdict) return;
+
+      let html = `<table class="riso-table"><thead><tr>`;
+      pat.headers.forEach(function (h) { html += `<th>${h}</th>`; });
+      html += `</tr></thead><tbody>`;
+
+      pat.rows.forEach(function (r, idx) {
+        const isHi = (activeRow === 99 || idx === activeRow);
+        html += `<tr class="${isHi ? 'row-highlight' : ''}">`;
+        r.forEach(function (cell, cIdx) {
+          const isMatchCol = (cIdx === r.length - 1 || cIdx === (key === `dist` ? 4 : 3));
+          const styleStr = isMatchCol && isHi ? `font-weight:700; color:var(--primary);` : ``;
+          html += `<td style="${styleStr}">${cell}</td>`;
+        });
+        html += `</tr>`;
+      });
+
+      html += `</tbody></table>`;
+      out.innerHTML = html;
+      verdict.textContent = pat.verdict;
+    }
+
+    // =========================================================
+    // 6. LAB 2: MATRIX REDUCTION STEPPER
+    // =========================================================
+    function setMatrixStep(stepIdx) {
+      const box = document.getElementById('matrix-step-display');
+      if (!box) return;
+      const steps = [
+        `<p><strong>Step 1: Write in Matrix Form AX = B</strong></p>
+         <p>$$\\begin{bmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 2 \\\\ 1 & 1 & 2 \\end{bmatrix} \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\\\ 4 \\end{bmatrix}$$</p>
+         <p style="margin-bottom:0;">Goal: First column ke neeche wale 2 aur 1 ko zero banana hai!</p>`,
+        `<p><strong>Step 2: Apply $R_2 \\to R_2 - 2R_1$ and $R_3 \\to R_3 - R_1$</strong></p>
+         <p>$$\\begin{bmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\\\ 3 \\end{bmatrix}$$</p>
+         <p style="margin-bottom:0;">Dekho! Ek hi step mein upper triangular matrix ban gaya (zeros below diagonal)!</p>`,
+        `<p><strong>Step 3: Re-write &amp; Back-Substitute</strong></p>
+         <p>Row 3 gives: $\\mathbf{z = 3}$<br>
+         Row 2 gives: $\\mathbf{y = 0}$<br>
+         Row 1 gives: $x + y + z = 1 \\implies x + 0 + 3 = 1 \\implies \\mathbf{x = -2}$</p>
+         <p style="margin-bottom:0; color:var(--primary); font-weight:700;">Final Answer: (x, y, z) = (-2, 0, 3)</p>`
+      ];
+      box.innerHTML = steps[stepIdx] || steps[0];
+      renderMathInElementSafe(box);
+    }
+
+    // =========================================================
+    // 7. LAB 3: PROFIT MAXIMIZATION CURVE
+    // =========================================================
+    function updateProfitLab(val) {
+      const x = Number(val);
+      const readout = document.getElementById('units-readout');
+      const chartEl = document.getElementById('profit-chart');
+      const statsEl = document.getElementById('profit-stats');
+      if (readout) readout.textContent = String(x);
+      if (!chartEl || !statsEl) return;
+
+      const rev = 180 * x - x * x;
+      const cost = x * x + 60 * x + 50;
+      const profit = rev - cost;
+      const slope = -4 * x + 120;
+
+      const w = 440, h = 230, padL = 46, padR = 16, padT = 18, padB = 30;
+      const pw = w - padL - padR, ph = h - padT - padB;
+      const mapX = function (u) { return padL + (u / 60) * pw; };
+      const mapY = function (valY) { return padT + ph - ((valY + 200) / 2200) * ph; };
+
+      let pathPts = [];
+      for (let u = 0; u <= 60; u += 2) {
+        const pVal = -2 * u * u + 120 * u - 50;
+        pathPts.push(`${mapX(u).toFixed(1)},${mapY(pVal).toFixed(1)}`);
+      }
+
+      const cx = mapX(x);
+      const cy = mapY(profit);
+      const zeroY = mapY(0);
+
+      let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Profit Function Curve">`;
+      svg += `<line x1="${padL}" y1="${zeroY}" x2="${w - padR}" y2="${zeroY}" stroke="var(--outline)" stroke-width="1.5" stroke-dasharray="4,3" />`;
+      svg += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<polyline points="${pathPts.join(' ')}" fill="none" stroke="var(--data-1)" stroke-width="3" stroke-linecap="round" />`;
+      svg += `<circle cx="${mapX(30)}" cy="${mapY(1750)}" r="5" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<text x="${mapX(30)}" y="${mapY(1750) - 9}" text-anchor="middle" font-family="var(--font-label)" font-size="10" font-weight="700" fill="var(--tertiary)">Max @ x=30 (₹1,750)</text>`;
+      svg += `<line x1="${cx}" y1="${h - padB}" x2="${cx}" y2="${cy}" stroke="var(--data-2)" stroke-dasharray="3,3" stroke-width="1.5" />`;
+      svg += `<circle cx="${cx}" cy="${cy}" r="6" fill="var(--secondary)" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<text x="${mapX(0)}" y="${h - 10}" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface)">0</text>`;
+      svg += `<text x="${mapX(30)}" y="${h - 10}" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface)">30</text>`;
+      svg += `<text x="${mapX(60)}" y="${h - 10}" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface)">60</text>`;
+      svg += `</svg>`;
+
+      chartEl.innerHTML = svg;
+      const statusText = slope === 0 ? `MAXIMA REACHED (π'(x) = 0)!` : (slope > 0 ? `Profit Rising (π'(x) > 0)` : `Profit Falling (π'(x) < 0)`);
+      statsEl.innerHTML = `Revenue R(${x}) = ₹${rev.toLocaleString()} | Cost C(${x}) = ₹${cost.toLocaleString()}<br>Profit π(${x}) = <strong style="color:var(--primary)">₹${profit.toLocaleString()}</strong> | Slope π'(${x}) = ${slope} → <span style="color:var(--tertiary)">${statusText}</span>`;
+    }
+
+    // =========================================================
+    // 8. LAB 4: DEFINITE INTEGRAL AREA
+    // =========================================================
+    function updateAreaLab() {
+      const slA = document.getElementById('slider-a');
+      const slB = document.getElementById('slider-b');
+      const lblA = document.getElementById('val-a');
+      const lblB = document.getElementById('val-b');
+      const chartEl = document.getElementById('area-chart');
+      const statsEl = document.getElementById('area-stats');
+      if (!slA || !slB || !chartEl || !statsEl) return;
+
+      let a = Number(slA.value);
+      let b = Number(slB.value);
+      if (a >= b) {
+        b = a + 0.5;
+        slB.value = String(b);
+      }
+      if (lblA) lblA.textContent = String(a);
+      if (lblB) lblB.textContent = String(b);
+
+      const area = (Math.pow(b, 3) - Math.pow(a, 3)) / 3;
+      const w = 440, h = 230, padL = 40, padR = 16, padT = 18, padB = 28;
+      const pw = w - padL - padR, ph = h - padT - padB;
+      const mapX = function (u) { return padL + (u / 5) * pw; };
+      const mapY = function (v) { return padT + ph - (v / 25) * ph; };
+
+      let areaPoly = [`${mapX(a).toFixed(1)},${mapY(0).toFixed(1)}`];
+      const steps = 20;
+      for (let i = 0; i <= steps; i++) {
+        const u = a + (b - a) * (i / steps);
+        areaPoly.push(`${mapX(u).toFixed(1)},${mapY(u * u).toFixed(1)}`);
+      }
+      areaPoly.push(`${mapX(b).toFixed(1)},${mapY(0).toFixed(1)}`);
+
+      let curvePts = [];
+      for (let u = 0; u <= 5; u += 0.25) {
+        curvePts.push(`${mapX(u).toFixed(1)},${mapY(u * u).toFixed(1)}`);
+      }
+
+      let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Area Under Curve y = x squared">`;
+      svg += `<polygon class="overprint-mark" points="${areaPoly.join(' ')}" fill="var(--secondary)" opacity="0.55" />`;
+      svg += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<polyline points="${curvePts.join(' ')}" fill="none" stroke="var(--data-1)" stroke-width="3" />`;
+      for (let t = 0; t <= 5; t += 1) {
+        svg += `<text x="${mapX(t)}" y="${h - 10}" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface)">${t}</text>`;
+      }
+      svg += `</svg>`;
+
+      chartEl.innerHTML = svg;
+      statsEl.innerHTML = `Area = ∫(${a} to ${b}) x² dx = [(${b})³ - (${a})³] / 3 = <strong style="color:var(--primary)">${area.toFixed(2)} sq. units</strong>`;
+    }
+
+    // =========================================================
+    // 9. LAB 5: BILL DISCOUNTING CALCULATOR
+    // =========================================================
+    function updateBillCalc() {
+      const sdEl = document.getElementById('input-sd');
+      const mEl = document.getElementById('input-months');
+      const rEl = document.getElementById('input-rate');
+      const outEl = document.getElementById('bill-output');
+      if (!sdEl || !mEl || !rEl || !outEl) return;
+
+      const sd = Math.max(0, Number(sdEl.value) || 0);
+      const months = Math.max(1, Number(mEl.value) || 1);
+      const rate = Math.max(0.1, Number(rEl.value) || 1);
+      const n = months / 12;
+
+      const pw = sd / (1 + (n * rate) / 100);
+      const td = sd - pw;
+      const bd = (sd * n * rate) / 100;
+      const cv = sd - bd;
+      const bg = bd - td;
+
+      outEl.innerHTML = `
+        <div class="board-box-header">
+          <span>Step-by-Step Board Solution</span>
+          <span>n = ${months}/12 = ${n.toFixed(3)} yrs</span>
+        </div>
+        <p style="margin-bottom:var(--space-xs);"><strong>1. Present Worth (PW):</strong> <em>SD</em> / (1 + <em>nr</em>/100) = <strong>₹${pw.toFixed(2)}</strong></p>
+        <p style="margin-bottom:var(--space-xs);"><strong>2. True Discount (TD):</strong> <em>SD</em> &minus; <em>PW</em> = <strong>₹${td.toFixed(2)}</strong></p>
+        <p style="margin-bottom:var(--space-xs);"><strong>3. Banker's Discount (BD):</strong> (<em>SD</em> &times; <em>n</em> &times; <em>r</em>) / 100 = <strong>₹${bd.toFixed(2)}</strong></p>
+        <p style="margin-bottom:var(--space-xs);"><strong>4. Cash Value (CV):</strong> <em>SD</em> &minus; <em>BD</em> = <strong>₹${cv.toFixed(2)}</strong></p>
+        <p style="margin-bottom:0; color:var(--tertiary); font-weight:700;">5. Banker's Gain (BG = BD − TD): ₹${bg.toFixed(2)}</p>
+      `;
+    }
+
+    // =========================================================
+    // 10. LAB 6: TIME SERIES VISUALIZER
+    // =========================================================
+    const tsLayers = { ma5: true, ma3: false, ls: false };
+
+    function toggleTSLayer(key, btn) {
+      tsLayers[key] = !tsLayers[key];
+      if (btn) btn.classList.toggle('is-active', tsLayers[key]);
+      renderTSChart();
+    }
+
+    function renderTSChart() {
+      const chartEl = document.getElementById('timeseries-chart');
+      const tblEl = document.getElementById('ts-table-summary');
+      if (!chartEl || !tblEl) return;
+
+      const w = 480, h = 290, padL = 40, padR = 16, padT = 20, padB = 34;
+      const pw = w - padL - padR, ph = h - padT - padB;
+      const mapX = function (idx) { return padL + (idx / 9) * pw; };
+      const mapY = function (v) { return padT + ph - (v / 70) * ph; };
+
+      let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Time Series Chart 1966 to 1975">`;
+      for (let yv = 0; yv <= 70; yv += 20) {
+        const y = mapY(yv);
+        svg += `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="var(--outline-variant)" stroke-dasharray="3,3" stroke-width="1" />`;
+        svg += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-family="var(--font-label)" font-size="10" fill="var(--on-surface-variant)">${yv}</text>`;
+      }
+      svg += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+
+      const origPts = TS_PYQ.values.map(function (v, i) { return `${mapX(i).toFixed(1)},${mapY(v).toFixed(1)}`; });
+      svg += `<polyline points="${origPts.join(' ')}" fill="none" stroke="var(--data-3)" stroke-width="2.5" />`;
+      TS_PYQ.values.forEach(function (v, i) {
+        svg += `<circle cx="${mapX(i)}" cy="${mapY(v)}" r="4" fill="var(--data-3)" />`;
+        if (i % 2 === 0 || i === 9) {
+          svg += `<text x="${mapX(i)}" y="${h - 12}" text-anchor="middle" font-family="var(--font-label)" font-size="10" fill="var(--on-surface)">${TS_PYQ.years[i]}</text>`;
+        }
+      });
+
+      if (tsLayers.ma5) {
+        const ma5Pts = [];
+        TS_PYQ.ma5.forEach(function (v, i) {
+          if (v !== null) ma5Pts.push(`${mapX(i).toFixed(1)},${mapY(v).toFixed(1)}`);
+        });
+        svg += `<polyline points="${ma5Pts.join(' ')}" fill="none" stroke="var(--data-1)" stroke-width="3.5" stroke-linecap="round" />`;
+        TS_PYQ.ma5.forEach(function (v, i) {
+          if (v !== null) svg += `<circle cx="${mapX(i)}" cy="${mapY(v)}" r="4.5" fill="var(--primary-container)" stroke="var(--data-1)" stroke-width="2" />`;
+        });
+      }
+
+      if (tsLayers.ma3) {
+        const ma3Pts = [];
+        TS_PYQ.ma3.forEach(function (v, i) {
+          if (v !== null) ma3Pts.push(`${mapX(i).toFixed(1)},${mapY(v).toFixed(1)}`);
+        });
+        svg += `<polyline points="${ma3Pts.join(' ')}" fill="none" stroke="var(--data-2)" stroke-width="2.5" stroke-dasharray="6,3" />`;
+      }
+
+      if (tsLayers.ls) {
+        const lsPts = TS_PYQ.ls.map(function (v, i) { return `${mapX(i).toFixed(1)},${mapY(v).toFixed(1)}`; });
+        svg += `<polyline points="${lsPts.join(' ')}" fill="none" stroke="var(--data-4)" stroke-width="2.5" />`;
+      }
+
+      svg += `</svg>`;
+      chartEl.innerHTML = svg;
+
+      tblEl.innerHTML = `
+        <table class="riso-table">
+          <thead><tr><th>Year</th><th>Actual</th><th>5-Yr MA (PYQ)</th></tr></thead>
+          <tbody>
+            <tr><td>1966–67</td><td>20, 25</td><td>— (Blank!)</td></tr>
+            <tr class="row-highlight"><td>1968–73</td><td>25,30,35,30,45,40</td><td>27, 29, 33, 36, 41, 47</td></tr>
+            <tr><td>1974–75</td><td>55, 65</td><td>— (Blank!)</td></tr>
+          </tbody>
+        </table>
+      `;
+    }
+
+    // =========================================================
+    // 11. LAB 7: LPP FEASIBLE REGION
+    // =========================================================
+    function selectLPPCorner(corner) {
+      const chartEl = document.getElementById('lpp-chart');
+      const resEl = document.getElementById('lpp-result');
+      if (!chartEl || !resEl) return;
+
+      const corners = {
+        A: { x: 4, y: 0, z: 16, msg: `Corner A (4, 0): Z = 4(4) + 6(0) = 16` },
+        C: { x: 0, y: 4, z: 24, msg: `Corner C (0, 4): Z = 4(0) + 6(4) = 24` },
+        B: { x: 0, y: 6, z: 36, msg: `Corner B (0, 6): Z = 4(0) + 6(6) = 36 — MAXIMUM OPTIMAL!` }
+      };
+      const sel = corners[corner] || corners.B;
+
+      const w = 400, h = 230, padL = 40, padR = 20, padT = 16, padB = 28;
+      const pw = w - padL - padR, ph = h - padT - padB;
+      const mapX = function (u) { return padL + (u / 6) * pw; };
+      const mapY = function (v) { return padT + ph - (v / 7) * ph; };
+
+      const poly = `${mapX(4)},${mapY(0)} ${mapX(0)},${mapY(6)} ${mapX(0)},${mapY(4)}`;
+
+      let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="LPP Feasible Region Triangle">`;
+      svg += `<polygon class="overprint-mark" points="${poly}" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${mapX(0)}" y1="${mapY(6)}" x2="${mapX(4)}" y2="${mapY(0)}" stroke="var(--data-1)" stroke-width="2.5" />`;
+      svg += `<line x1="${mapX(0)}" y1="${mapY(4)}" x2="${mapX(4)}" y2="${mapY(0)}" stroke="var(--data-2)" stroke-width="2.5" />`;
+      svg += `<circle cx="${mapX(4)}" cy="${mapY(0)}" r="5" fill="var(--on-surface)" />`;
+      svg += `<circle cx="${mapX(0)}" cy="${mapY(4)}" r="5" fill="var(--on-surface)" />`;
+      svg += `<circle cx="${mapX(0)}" cy="${mapY(6)}" r="5" fill="var(--on-surface)" />`;
+      svg += `<circle cx="${mapX(sel.x)}" cy="${mapY(sel.y)}" r="8" fill="var(--secondary)" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<text x="${mapX(4)}" y="${h - 10}" text-anchor="middle" font-family="var(--font-label)" font-size="10">(4,0)</text>`;
+      svg += `<text x="${padL - 8}" y="${mapY(6) + 4}" text-anchor="end" font-family="var(--font-label)" font-size="10">6</text>`;
+      svg += `<text x="${padL - 8}" y="${mapY(4) + 4}" text-anchor="end" font-family="var(--font-label)" font-size="10">4</text>`;
+      svg += `</svg>`;
+
+      chartEl.innerHTML = svg;
+      resEl.innerHTML = `<strong style="color:var(--primary)">${sel.msg}</strong>`;
+    }
+
+    // =========================================================
+    // 12. LAB 8: ASSIGNMENT HUNGARIAN STEPPER
+    // =========================================================
+    function setAssignStep(stepIdx, btn) {
+      if (btn && btn.parentElement) {
+        btn.parentElement.querySelectorAll('.btn').forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+      }
+      const box = document.getElementById('assign-matrix-box');
+      if (!box) return;
+
+      const jobs = [`P`, `Q`, `R`, `S`];
+      const orig = [
+        [31, 25, 33, 29],
+        [25, 24, 23, 21],
+        [19, 21, 23, 24],
+        [38, 36, 34, 40]
+      ];
+      const red = [
+        [6, 0, 8, 4],
+        [4, 3, 2, 0],
+        [0, 2, 4, 5],
+        [4, 2, 0, 6]
+      ];
+      const assignMap = { 0: 1, 1: 3, 2: 0, 3: 2 };
+
+      const mat = stepIdx === 0 ? orig : red;
+      let html = `<table class="matrix-table"><thead><tr><th>Job \\ Mach</th><th>I</th><th>II</th><th>III</th><th>IV</th></tr></thead><tbody>`;
+      mat.forEach(function (row, rIdx) {
+        html += `<tr><th>${jobs[rIdx]}</th>`;
+        row.forEach(function (val, cIdx) {
+          let cls = ``;
+          if (stepIdx === 1 && val === 0) cls = `cell-zero`;
+          if (stepIdx === 2) {
+            if (assignMap[rIdx] === cIdx) cls = `cell-assigned`;
+            else if (val === 0) cls = `cell-zero`;
+          }
+          const displayVal = (stepIdx === 2 && assignMap[rIdx] === cIdx) ? `[${orig[rIdx][cIdx]}]` : val;
+          html += `<td class="${cls}">${displayVal}</td>`;
+        });
+        html += `</tr>`;
+      });
+      html += `</tbody></table>`;
+
+      const notes = [
+        `Original Cost Matrix (₹). Har row ka minimum: P=25, Q=21, R=19, S=34.`,
+        `Row &amp; Column Min subtracted! Har column mein already 0 hai, aur 4 lines lagti hain (n = 4).`,
+        `Optimal Assignment: P→II (25), Q→IV (21), R→I (19), S→III (34) = Total Min Cost ₹99!`
+      ];
+      html += `<p style="font-size:0.9rem; font-weight:600; margin-top:var(--space-xs); margin-bottom:0;">${notes[stepIdx]}</p>`;
+      box.innerHTML = html;
+    }
+
+    // =========================================================
+    // 13. LAB 9: BINOMIAL DISTRIBUTION SIMULATOR
+    // =========================================================
+    function nCr(n, r) {
+      if (r < 0 || r > n) return 0;
+      let res = 1;
+      for (let i = 1; i <= r; i++) {
+        res = (res * (n - i + 1)) / i;
+      }
+      return res;
+    }
+
+    function updateBinomialLab() {
+      const slN = document.getElementById('slider-n');
+      const slP = document.getElementById('slider-p');
+      const lblN = document.getElementById('val-n');
+      const lblP = document.getElementById('val-p');
+      const chartEl = document.getElementById('binomial-chart');
+      const statsEl = document.getElementById('binomial-stats');
+      if (!slN || !slP || !chartEl || !statsEl) return;
+
+      const n = Number(slN.value);
+      const p = Number(slP.value);
+      const q = 1 - p;
+      if (lblN) lblN.textContent = String(n);
+      if (lblP) lblP.textContent = p.toFixed(2);
+
+      const probs = [];
+      let maxP = 0;
+      for (let k = 0; k <= n; k++) {
+        const pk = nCr(n, k) * Math.pow(p, k) * Math.pow(q, n - k);
+        probs.push(pk);
+        if (pk > maxP) maxP = pk;
+      }
+
+      const w = 480, h = 250, padL = 36, padR = 12, padT = 20, padB = 28;
+      const pw = w - padL - padR, ph = h - padT - padB;
+      const slotW = pw / (n + 1);
+      const barW = Math.min(34, slotW * 0.68);
+      const scaleMax = Math.max(0.4, maxP * 1.15);
+
+      let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Binomial Probability Mass Function">`;
+      svg += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+      svg += `<line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="var(--outline)" stroke-width="2" />`;
+
+      probs.forEach(function (pk, k) {
+        const bh = (pk / scaleMax) * ph;
+        const x = padL + k * slotW + (slotW - barW) / 2;
+        const y = padT + ph - bh;
+        const fill = pk === maxP ? `var(--data-2)` : `var(--data-1)`;
+        svg += `<rect class="overprint-mark" x="${x}" y="${y}" width="${barW}" height="${bh}" rx="2" fill="${fill}" />`;
+        svg += `<text x="${x + barW / 2}" y="${y - 5}" text-anchor="middle" font-family="var(--font-label)" font-size="9.5" font-weight="700" fill="var(--on-surface)">${pk.toFixed(2)}</text>`;
+        svg += `<text x="${x + barW / 2}" y="${h - 10}" text-anchor="middle" font-family="var(--font-label)" font-size="10.5" font-weight="700" fill="var(--on-surface)">x=${k}</text>`;
+      });
+
+      svg += `</svg>`;
+      chartEl.innerHTML = svg;
+
+      const mean = n * p;
+      const variance = n * p * q;
+      statsEl.innerHTML = `Mean E(X) = np = <strong>${mean.toFixed(2)}</strong><br>Variance Var(X) = npq = <strong>${variance.toFixed(2)}</strong> | SD = ${Math.sqrt(variance).toFixed(2)}`;
+    }
+
+    // =========================================================
+    // 14. CHECKLIST & PERSISTENCE
+    // =========================================================
+    function renderChecklist() {
+      const box = document.getElementById('chapter-checklist');
+      if (!box) return;
+
+      let html = ``;
+      WEIGHTAGE_DATA.forEach(function (ch) {
+        const isDone = appState.completedChapters.indexOf(ch.id) !== -1;
+        const labelPrefix = ch.part === `p1` ? `P1` : `P2`;
+        html += `
+          <label class="check-item ${isDone ? 'is-done' : ''}">
+            <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleChapterDone('${ch.id}', this.checked)">
+            <span>${labelPrefix} · ${ch.full} (${ch.marks}M)</span>
+          </label>
+        `;
+      });
+      box.innerHTML = html;
+      updateMasteryBar();
+    }
+
+    function toggleChapterDone(id, checked) {
+      const idx = appState.completedChapters.indexOf(id);
+      if (checked && idx === -1) appState.completedChapters.push(id);
+      if (!checked && idx !== -1) appState.completedChapters.splice(idx, 1);
+      renderChecklist();
+      saveState();
+    }
+
+    function updateMasteryBar() {
+      const count = appState.completedChapters.length;
+      const txt = document.getElementById('mastery-text');
+      const bar = document.getElementById('mastery-bar');
+      if (txt) txt.textContent = `${count} / 16 Chapters`;
+      if (bar) bar.style.width = `${Math.round((count / 16) * 100)}%`;
+    }
+
+    // =========================================================
+    // 15. RECALL TEST WITH MISTAKE CORRECTION
+    // =========================================================
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      if (!container) return;
+
+      let html = ``;
+      RECALL_QUESTIONS.forEach(function (q, qIdx) {
+        const picked = appState.quizAnswers[q.id];
+        const hasPicked = typeof picked === 'number';
+        const isRight = hasPicked && picked === q.correct;
+
+        html += `<article class="quiz-card" id="card-${q.id}">`;
+        html += `<div class="btn-row" style="justify-content: space-between;"><span class="kicker-magenta">Q${qIdx + 1} · ${q.tag}</span></div>`;
+        html += `<p style="font-weight:700; margin-bottom:var(--space-xs);">${q.prompt}</p>`;
+        html += `<div class="quiz-options">`;
+
+        q.options.forEach(function (opt, oIdx) {
+          let cls = `quiz-opt-btn`;
+          if (hasPicked) {
+            if (oIdx === q.correct) cls += ` is-correct`;
+            else if (oIdx === picked) cls += ` is-wrong`;
+          }
+          html += `<button type="button" class="${cls}" onclick="answerRecall('${q.id}', ${oIdx})">${String.fromCharCode(65 + oIdx)}. ${opt}</button>`;
+        });
+
+        html += `</div>`;
+        if (hasPicked) {
+          html += `<div class="quiz-feedback show ${isRight ? 'fb-ok' : 'fb-err'}">
+            <strong>${isRight ? 'Teacher Feedback (Correct!):' : 'Teacher Correction (Mistake Caught!):'}</strong> ${isRight ? q.okMsg : q.errMsg}
+          </div>`;
+        }
+        html += `</article>`;
+      });
+
+      container.innerHTML = html;
+      updateQuizScore();
+    }
+
+    function answerRecall(qId, optionIdx) {
+      appState.quizAnswers[qId] = optionIdx;
+      saveState();
+      renderQuiz();
+    }
+
+    function updateQuizScore() {
+      const badge = document.getElementById('quiz-score-badge');
+      if (!badge) return;
+      let score = 0;
+      RECALL_QUESTIONS.forEach(function (q) {
+        if (appState.quizAnswers[q.id] === q.correct) score += 1;
+      });
+      badge.textContent = `Score: ${score} / ${RECALL_QUESTIONS.length}`;
+    }
+
+    // =========================================================
+    // 16. EXPORT & INLINE TWO-STEP RESET
+    // =========================================================
+    function exportRevisionSummary() {
+      let score = 0;
+      RECALL_QUESTIONS.forEach(function (q) {
+        if (appState.quizAnswers[q.id] === q.correct) score += 1;
+      });
+
+      const doneNames = WEIGHTAGE_DATA
+        .filter(function (c) { return appState.completedChapters.indexOf(c.id) !== -1; })
+        .map(function (c) { return `- [x] ${c.full} (${c.marks}M)`; });
+
+      const pendingNames = WEIGHTAGE_DATA
+        .filter(function (c) { return appState.completedChapters.indexOf(c.id) === -1; })
+        .map(function (c) { return `- [ ] ${c.full} (${c.marks}M)`; });
+
+      const content = [
+        `CLASS 12 MAHARASHTRA HSC COMMERCE — MATHS 1 & 2 REVISION SUMMARY`,
+        `================================================================`,
+        `Recall Test Score: ${score} / ${RECALL_QUESTIONS.length}`,
+        `Chapters Mastered: ${doneNames.length} / 16`,
+        ``,
+        `COMPLETED CHAPTERS:`,
+        doneNames.length ? doneNames.join('\n') : `(None marked yet)`,
+        ``,
+        `REMAINING CHAPTERS:`,
+        pendingNames.join('\n'),
+        ``,
+        `GOLDEN BOARD RULE: Formula -> Substitution -> Working -> Final Answer with Unit`
+      ].join('\n');
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: 'text/plain',
+          encoding: 'UTF-8',
+          filename: 'hsc_commerce_maths_revision.txt'
+        });
+      }
+    }
+
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `Click again to confirm reset`;
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = `Reset Progress`;
+      appState = { completedChapters: [], quizAnswers: {} };
+      saveState();
+      renderChecklist();
+      renderQuiz();
+    }
+
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
